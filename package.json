@@ -1,0 +1,7 @@
+{
+  "name": "internship-engine-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Auto-updating off-campus Internship Engine (Software, Data, Product, Consulting) for Vercel + Google Sheets"
+}

@@ -1,0 +1,3336 @@
+<!DOCTYPE html>
+<html lang="en" data-vercel-api="true">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Engine — India &amp; Remote Off-Campus Roles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111726;
+      --panel-hover: #162035;
+      --panel-elevated: #141c2e;
+      --border: #1e293b;
+      --border-highlight: #334155;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-glow: rgba(37, 99, 235, 0.2);
+      --emerald: #10b981;
+      --emerald-bg: rgba(16, 185, 129, 0.14);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --amber-bg: rgba(245, 158, 11, 0.15);
+      --amber-text: #fcd34d;
+      --blue-bg: rgba(59, 130, 246, 0.15);
+      --blue-text: #93c5fd;
+      --indigo-bg: rgba(99, 102, 241, 0.16);
+      --indigo-text: #c4b5fd;
+      --cyan-bg: rgba(6, 182, 212, 0.15);
+      --cyan-text: #67e8f9;
+      --rose-bg: rgba(244, 63, 94, 0.15);
+      --rose-text: #fda4af;
+      --purple-bg: rgba(168, 85, 247, 0.16);
+      --purple-text: #d8b4fe;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .app-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px 56px;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 4px 14px var(--accent-glow);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--blue-bg);
+      color: var(--blue-text);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+    }
+
+    .navbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--emerald-bg);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.28);
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.92); }
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text-primary);
+    }
+
+    .nav-btn:hover {
+      background: var(--panel-hover);
+      border-color: var(--border-highlight);
+    }
+
+    .nav-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .nav-btn.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .nav-btn.active-tracker {
+      background: rgba(37, 99, 235, 0.18);
+      border-color: rgba(59, 130, 246, 0.5);
+      color: var(--blue-text);
+    }
+
+    /* Hero Header */
+    .hero-header {
+      padding: 32px 0 24px;
+    }
+
+    .hero-header h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .hero-header p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    /* Metrics Grid */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .metric-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .metric-card:hover {
+      border-color: var(--border-highlight);
+      background: var(--panel-elevated);
+    }
+
+    .metric-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .metric-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .metric-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 5px;
+    }
+
+    /* Control Panel */
+    .control-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 320px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      padding: 10px 36px 10px 38px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 9px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .clear-search-btn.visible {
+      display: inline-flex;
+    }
+
+    .clear-search-btn:hover {
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--text-primary);
+    }
+
+    .filter-controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .category-pills {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .cat-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cat-btn:hover {
+      border-color: var(--border-highlight);
+      color: var(--text-primary);
+      background: var(--panel-hover);
+    }
+
+    .cat-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 10px var(--accent-glow);
+    }
+
+    .cat-count {
+      font-size: 11px;
+      opacity: 0.8;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    .cat-btn:not(.active) .cat-count {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-muted);
+    }
+
+    .select-group {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .select-input {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 7px 28px 7px 11px;
+      outline: none;
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 9px center;
+      transition: border-color 0.15s ease;
+    }
+
+    .select-input:focus, .select-input:hover {
+      border-color: var(--border-highlight);
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+      padding: 4px 2px;
+    }
+
+    .checkbox-label input {
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    .reset-link-btn {
+      background: transparent;
+      border: none;
+      color: var(--blue-text);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: 6px;
+      display: none;
+    }
+
+    .reset-link-btn.visible {
+      display: inline-flex;
+    }
+
+    .reset-link-btn:hover {
+      background: rgba(59, 130, 246, 0.12);
+    }
+
+    /* Data Table */
+    .table-container {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 34px;
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 960px;
+    }
+
+    thead th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 13, 22, 0.45);
+      white-space: nowrap;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      transition: background 0.14s ease;
+    }
+
+    tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: var(--panel-hover);
+    }
+
+    tbody td {
+      padding: 14px 16px;
+      vertical-align: middle;
+    }
+
+    .company-cell {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 165px;
+    }
+
+    .company-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      color: #ffffff;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .company-name-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      line-height: 1.25;
+    }
+
+    .track-status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #6ee7b7;
+    }
+
+    .role-title-btn {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      transition: color 0.14s ease;
+    }
+
+    .role-title-btn:hover {
+      color: var(--blue-text);
+    }
+
+    .work-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    .work-badge.remote {
+      background: var(--emerald-bg);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    .work-badge.hybrid {
+      background: var(--cyan-bg);
+      color: var(--cyan-text);
+      border: 1px solid rgba(6, 182, 212, 0.25);
+    }
+
+    .stack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .stack-tag {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: rgba(30, 41, 59, 0.85);
+      color: #cbd5e1;
+      border: 1px solid rgba(51, 65, 85, 0.7);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .pill-season-confirmed {
+      background: var(--blue-bg);
+      color: var(--blue-text);
+    }
+
+    .pill-season-est {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+    }
+
+    .pill-cat-software {
+      background: var(--indigo-bg);
+      color: var(--indigo-text);
+    }
+
+    .pill-cat-data {
+      background: var(--cyan-bg);
+      color: var(--cyan-text);
+    }
+
+    .pill-cat-product {
+      background: var(--rose-bg);
+      color: var(--rose-text);
+    }
+
+    .pill-cat-consulting {
+      background: var(--purple-bg);
+      color: var(--purple-text);
+    }
+
+    .location-text {
+      color: var(--text-secondary);
+      font-size: 13px;
+      max-width: 190px;
+    }
+
+    .stipend-text {
+      font-weight: 600;
+      font-size: 13px;
+      white-space: nowrap;
+      color: var(--text-primary);
+    }
+
+    .stipend-empty {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .posted-text {
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .action-cell {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      justify-content: flex-end;
+      white-space: nowrap;
+    }
+
+    .save-icon-btn {
+      width: 31px;
+      height: 31px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+
+    .save-icon-btn:hover {
+      border-color: var(--border-highlight);
+      color: var(--text-primary);
+    }
+
+    .save-icon-btn.saved {
+      background: rgba(16, 185, 129, 0.15);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #34d399;
+    }
+
+    .apply-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .apply-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 46px 20px;
+      color: var(--text-secondary);
+    }
+
+    .empty-state p {
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    /* Hiring Drop Radar Section */
+    .card-section {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+
+    .card-section-header {
+      padding: 20px 20px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .card-section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .card-section-sub {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .radar-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 13, 22, 0.3);
+    }
+
+    .radar-search-wrap {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 360px;
+    }
+
+    .radar-table {
+      min-width: 760px;
+    }
+
+    .pill-conf-verified {
+      background: var(--emerald-bg);
+      color: #6ee7b7;
+    }
+
+    .pill-conf-typical {
+      background: var(--blue-bg);
+      color: var(--blue-text);
+    }
+
+    .pill-conf-rolling {
+      background: rgba(100, 116, 139, 0.22);
+      color: #cbd5e1;
+    }
+
+    .status-open {
+      color: #34d399;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-open::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .status-waiting {
+      color: var(--amber-text);
+      font-weight: 600;
+    }
+
+    .status-dropped {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-link-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-link-btn:hover {
+      color: var(--text-primary);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--panel);
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 580px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .modal-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: var(--panel-hover);
+      color: var(--text-primary);
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .detail-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .detail-meta-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+
+    .detail-meta-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .detail-meta-value {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .status-pills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .status-choice-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .status-choice-btn:hover {
+      border-color: var(--border-highlight);
+      color: var(--text-primary);
+    }
+
+    .status-choice-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .text-input, .textarea-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      padding: 9px 12px;
+      outline: none;
+    }
+
+    .text-input:focus, .textarea-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .textarea-input {
+      min-height: 78px;
+      resize: vertical;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .form-full {
+      grid-column: 1 / -1;
+    }
+
+    .modal-footer {
+      padding: 14px 22px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Feed Status Banner */
+    .feed-status-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .feed-status-box.ok {
+      border-color: rgba(16, 185, 129, 0.35);
+      background: rgba(16, 185, 129, 0.08);
+      color: #a7f3d0;
+    }
+
+    .feed-status-box.err {
+      border-color: rgba(244, 63, 94, 0.4);
+      background: rgba(244, 63, 94, 0.1);
+      color: #fda4af;
+    }
+
+    .helper-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mini-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--border-highlight);
+      color: var(--text-primary);
+      background: var(--panel-hover);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1e293b;
+      color: var(--text-primary);
+      border: 1px solid var(--border-highlight);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 150;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .app-container {
+        padding: 0 14px 44px;
+      }
+      .hero-header {
+        padding: 24px 0 18px;
+      }
+      .hero-header h1 {
+        font-size: 24px;
+      }
+      .metrics-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .detail-meta-grid, .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Navbar -->
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </span>
+        <span class="brand-title">Internship Engine</span>
+        <span class="brand-tag">India &amp; Remote</span>
+      </div>
+      <div class="navbar-actions">
+        <span class="live-pill" id="livePill">
+          <span class="live-dot"></span>
+          <span id="livePillText">Refreshed Hourly · 34 Open Roles</span>
+        </span>
+        <button type="button" class="nav-btn" id="trackerQuickBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>My Tracker (<span id="trackerCount">0</span>)</span>
+        </button>
+        <button type="button" class="nav-btn" id="openFeedModalBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          <span>Live Feed</span>
+        </button>
+        <button type="button" class="nav-btn primary" id="openAddRoleBtn">+ Add Role</button>
+      </div>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="hero-header">
+      <h1>India &amp; Remote Off-Campus Internships</h1>
+      <p>Verified SDE, AI Engineer, Data Analyst, Data Scientist, ML Research, Data Engineering, DevOps, Product, and Consulting off-campus roles for 2026–2028 batches.</p>
+    </section>
+
+    <!-- Metrics Grid -->
+    <section class="metrics-grid" aria-label="Dashboard metrics">
+      <div class="metric-card">
+        <div class="metric-label">Active Internships</div>
+        <div class="metric-value" id="metricActive">34</div>
+        <div class="metric-sub">Live verified postings</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Tracks Covered</div>
+        <div class="metric-value">4</div>
+        <div class="metric-sub">Software · Data · Product · Consulting</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Remote &amp; Hybrid</div>
+        <div class="metric-value" id="metricFlexible">0</div>
+        <div class="metric-sub">Flexible off-campus roles</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Radar Companies</div>
+        <div class="metric-value" id="metricRadar">24</div>
+        <div class="metric-sub">Tracked off-campus windows</div>
+      </div>
+    </section>
+
+    <!-- Control Panel -->
+    <section class="control-panel" aria-label="Internship filters">
+      <div class="search-row">
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="q" class="search-input" placeholder="Search company, role, location, or stack (e.g. Python, SQL, PRD, Case Study)..." autocomplete="off" />
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search">&times;</button>
+        </div>
+        <div class="select-group">
+          <select id="subrole" class="select-input" aria-label="Filter by specialization">
+            <option value="all">All Specializations</option>
+            <option value="SDE / Full Stack">SDE / Full Stack</option>
+            <option value="AI Engineer">AI Engineer</option>
+            <option value="Data Scientist">Data Scientist</option>
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="ML / Research">ML / Research</option>
+            <option value="Data Engineering">Data Engineering</option>
+            <option value="DevOps & Security">DevOps &amp; Security</option>
+            <option value="Product Management">Product Management</option>
+            <option value="Consulting & Advisory">Consulting &amp; Advisory</option>
+          </select>
+          <select id="cycle" class="select-input" aria-label="Filter by cycle">
+            <option value="all">All Cycles</option>
+            <option value="Summer 2027">Summer 2027</option>
+            <option value="Winter / Off-Cycle 2026–27">Winter / Off-Cycle 2026–27</option>
+          </select>
+          <select id="age" class="select-input" aria-label="Filter by posting age">
+            <option value="all">Posted Anytime</option>
+            <option value="2">Last 48 Hours</option>
+            <option value="7">Last 7 Days</option>
+            <option value="30">Last 30 Days</option>
+          </select>
+          <select id="sort" class="select-input" aria-label="Sort roles">
+            <option value="newest">Newest First</option>
+            <option value="company">Company (A–Z)</option>
+            <option value="stipend">Stipend Listed First</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-controls-row">
+        <div class="category-pills" id="categoryPills">
+          <button type="button" class="cat-btn active" data-cat="all">All Categories <span class="cat-count" data-count="all">34</span></button>
+          <button type="button" class="cat-btn" data-cat="Software">Software <span class="cat-count" data-count="Software">10</span></button>
+          <button type="button" class="cat-btn" data-cat="Data & AI">Data &amp; AI <span class="cat-count" data-count="Data & AI">8</span></button>
+          <button type="button" class="cat-btn" data-cat="Product">Product <span class="cat-count" data-count="Product">8</span></button>
+          <button type="button" class="cat-btn" data-cat="Consulting">Consulting <span class="cat-count" data-count="Consulting">8</span></button>
+          <button type="button" class="cat-btn" data-cat="Remote">Remote Only <span class="cat-count" data-count="Remote">0</span></button>
+        </div>
+        <div class="select-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="stated" />
+            <span>Stated Cycle Only</span>
+          </label>
+          <button type="button" id="resetFiltersBtn" class="reset-link-btn">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Internships Table -->
+    <section class="table-container" id="internshipsSection" aria-label="Active off-campus internships">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Role Title &amp; Stack</th>
+              <th>Season</th>
+              <th>Category</th>
+              <th>Location</th>
+              <th>Stipend / Pay</th>
+              <th>Posted</th>
+              <th style="text-align:right;">Action (<span id="actionCount">34</span>)</th>
+            </tr>
+          </thead>
+          <tbody id="rolesTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Hiring Drop Radar -->
+    <section class="card-section" id="radarSection" aria-label="Hiring Drop Radar">
+      <div class="card-section-header">
+        <div>
+          <h2 class="card-section-title">Hiring Drop Radar (<span id="radarCount">24</span>)</h2>
+          <p class="card-section-sub">Verified expected off-campus hiring windows across Software, Data, Product, and Consulting.</p>
+        </div>
+      </div>
+      <div class="radar-controls">
+        <div class="radar-search-wrap">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="rq" class="search-input" placeholder="Search radar companies..." autocomplete="off" />
+        </div>
+        <div class="category-pills" id="radarTrackPills">
+          <button type="button" class="cat-btn active" data-rtrack="all">All Tracks</button>
+          <button type="button" class="cat-btn" data-rtrack="Software">Software</button>
+          <button type="button" class="cat-btn" data-rtrack="Data & AI">Data &amp; AI</button>
+          <button type="button" class="cat-btn" data-rtrack="Product">Product</button>
+          <button type="button" class="cat-btn" data-rtrack="Consulting">Consulting</button>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="radar-table">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Track</th>
+              <th>Last Drop</th>
+              <th>Expected Window</th>
+              <th>Confidence</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="radarTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div>Internship Engine · Software, Data, Product &amp; Consulting Off-Campus Tracker · Snapshot Dec 25, 2026</div>
+      <div class="footer-actions">
+        <button type="button" class="footer-link-btn" id="exportDataBtn">Export Tracker JSON</button>
+        <button type="button" class="footer-link-btn" id="clearTrackerBtn">Clear Saved Data</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Role Detail & Tracker Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div id="detailCompanySub" style="font-size:12px;font-weight:600;color:#93c5fd;margin-bottom:4px;"></div>
+          <h3 class="modal-title" id="detailModalTitle">Role Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeDetailModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="detail-meta-grid" id="detailMetaGrid"></div>
+        <div>
+          <div class="field-label">Skills &amp; Focus Areas</div>
+          <div class="stack-list" id="detailStackList" style="margin-top:0;"></div>
+        </div>
+        <div>
+          <div class="field-label">Eligibility &amp; Off-Campus Notes</div>
+          <div id="detailNotesText" style="font-size:13px;color:var(--text-secondary);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px 12px;"></div>
+        </div>
+        <div>
+          <div class="field-label">Application Status</div>
+          <div class="status-pills-grid" id="statusChoices"></div>
+        </div>
+        <div>
+          <label class="field-label" for="userRoleNotes">Personal Notes / Referral Contact</label>
+          <textarea id="userRoleNotes" class="textarea-input" placeholder="Add referral name, OA link, case prep notes, or deadline reminders..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="nav-btn" id="saveRoleNoteBtn">Save Notes</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="apply-btn" id="detailApplyLink" style="padding:8px 15px;">Apply ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Custom Role Modal -->
+  <div class="modal-backdrop" id="addModal" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="addModalTitle">Add Off-Campus Internship</h3>
+        <button type="button" class="modal-close" id="closeAddModal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="addRoleForm">
+        <div class="modal-body">
+          <div class="form-grid">
+            <div>
+              <label class="field-label" for="addCompany">Company *</label>
+              <input type="text" id="addCompany" class="text-input" placeholder="e.g. Stripe" required />
+            </div>
+            <div>
+              <label class="field-label" for="addCategory">Track *</label>
+              <select id="addCategory" class="text-input" required>
+                <option value="Software">Software</option>
+                <option value="Data & AI">Data &amp; AI</option>
+                <option value="Product">Product</option>
+                <option value="Consulting">Consulting</option>
+              </select>
+            </div>
+            <div class="form-full">
+              <label class="field-label" for="addTitle">Role Title *</label>
+              <input type="text" id="addTitle" class="text-input" placeholder="e.g. Software Engineering Intern" required />
+            </div>
+            <div>
+              <label class="field-label" for="addCycle">Cycle *</label>
+              <select id="addCycle" class="text-input" required>
+                <option value="Winter / Off-Cycle 2026–27">Winter / Off-Cycle 2026–27</option>
+                <option value="Summer 2027">Summer 2027</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="addWorkMode">Work Mode *</label>
+              <select id="addWorkMode" class="text-input" required>
+                <option value="On-site">On-site</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="Remote">Remote</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="addLocation">Location *</label>
+              <input type="text" id="addLocation" class="text-input" placeholder="e.g. Bengaluru or Remote" required />
+            </div>
+            <div>
+              <label class="field-label" for="addStipend">Stipend / Pay</label>
+              <input type="text" id="addStipend" class="text-input" placeholder="e.g. ₹40,000/mo or —" />
+            </div>
+            <div class="form-full">
+              <label class="field-label" for="addStack">Skills / Stack (comma-separated)</label>
+              <input type="text" id="addStack" class="text-input" placeholder="e.g. Python, SQL, System Design" />
+            </div>
+            <div class="form-full">
+              <label class="field-label" for="addUrl">Official Portal / Apply URL *</label>
+              <input type="url" id="addUrl" class="text-input" placeholder="https://..." required />
+            </div>
+            <div class="form-full">
+              <label class="checkbox-label">
+                <input type="checkbox" id="addConfirmed" checked />
+                <span>Confirmed stated cycle (uncheck if estimated ~)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="nav-btn" id="cancelAddModal">Cancel</button>
+          <button type="submit" class="nav-btn primary">Add to Engine</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live Feed Settings Modal -->
+  <div class="modal-backdrop" id="feedModal" role="dialog" aria-modal="true" aria-labelledby="feedModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div style="font-size:12px;font-weight:600;color:#6ee7b7;margin-bottom:4px;">Google Sheets CSV · JSON Feed · Vercel API</div>
+          <h3 class="modal-title" id="feedModalTitle">Live Feed &amp; Auto-Sync</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeFeedModal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="feedSettingsForm">
+        <div class="modal-body">
+          <div class="feed-status-box" id="feedStatusBox">
+            <span id="feedStatusMsg">Using built-in Dec 2026 verified snapshot (34 roles).</span>
+          </div>
+          <div>
+            <label class="field-label" for="feedUrlInput">Internships Sheet CSV or JSON Feed URL (https://)</label>
+            <input type="url" id="feedUrlInput" class="text-input" placeholder="https://docs.google.com/spreadsheets/d/e/.../pub?gid=0&single=true&output=csv" />
+          </div>
+          <div>
+            <label class="field-label" for="radarUrlInput">Hiring Drop Radar CSV URL (optional, https://)</label>
+            <input type="url" id="radarUrlInput" class="text-input" placeholder="https://docs.google.com/spreadsheets/d/e/.../pub?gid=1&single=true&output=csv" />
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:6px;">
+              Connected to your published Google Sheet tabs. Edits in Google Sheets sync automatically.
+            </div>
+          </div>
+          <div class="form-grid">
+            <div>
+              <label class="field-label" for="feedRefreshSelect">Auto-Refresh Interval</label>
+              <select id="feedRefreshSelect" class="text-input">
+                <option value="0">Manual only</option>
+                <option value="15">Every 15 minutes</option>
+                <option value="60">Every 60 minutes</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="feedModeSelect">Feed Merge Mode</label>
+              <select id="feedModeSelect" class="text-input">
+                <option value="replace">Replace built-in roles</option>
+                <option value="merge">Merge with built-in roles</option>
+              </select>
+            </div>
+          </div>
+          <div class="helper-row">
+            <button type="button" class="mini-btn" id="downloadCsvTemplateBtn">Download Sheet CSV Template</button>
+            <button type="button" class="mini-btn" id="copyHeadersBtn">Copy Column Headers</button>
+            <button type="button" class="mini-btn" id="revertFeedBtn">Revert to Built-in</button>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="nav-btn" id="cancelFeedModal">Close</button>
+          <button type="submit" class="nav-btn primary" id="syncFeedSubmitBtn">Save &amp; Sync Now</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const ANCHOR_DATE = new Date('2026-12-25T00:00:00Z');
+      const STORAGE_KEY_TRACKING = 'internship_engine_tracking_v1';
+      const STORAGE_KEY_CUSTOM = 'internship_engine_custom_roles_v1';
+      const STORAGE_KEY_FEED = 'internship_engine_feed_cfg_v1';
+      const DEFAULT_ROLES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQqvNGhdeyCjkRZJwgaJpqu7VFVtxK9RTcYtd6Vm62uD6qbzMXM4AXFQVmsKkCZE0DN_Gha55mDoi0d/pub?gid=0&single=true&output=csv';
+      const DEFAULT_RADAR_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQqvNGhdeyCjkRZJwgaJpqu7VFVtxK9RTcYtd6Vm62uD6qbzMXM4AXFQVmsKkCZE0DN_Gha55mDoi0d/pub?gid=1&single=true&output=csv';
+
+      const INITIAL_ROLES = [
+        // SOFTWARE (10)
+        {
+          id: 'sw-rubrik-ui',
+          company: 'Rubrik',
+          title: 'Software Engineer (UI) - Winter Intern',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-27',
+          stack: ['React', 'TypeScript', 'UI', 'DSA'],
+          notes: '2027 batch off-campus winter internship focused on frontend architecture and UI engineering.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sw-amazon-sde',
+          company: 'Amazon (ADCI)',
+          title: 'SDE I Intern (University Talent)',
+          category: 'Software',
+          cycle: 'Summer 2027',
+          stated: false,
+          location: 'Bengaluru, Chennai, Hyderabad',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-10-23',
+          stack: ['DSA', 'Java', 'C++', 'OOD'],
+          notes: 'Eligible for 2027/2028 batches. High-bar DSA, Object-Oriented Design, and distributed systems fundamentals.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sw-incubyte-craft',
+          company: 'Incubyte',
+          title: 'Software Craftsperson Internship',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Remote',
+          workMode: 'Remote',
+          stipend: '6–8 LPA PPO',
+          posted: '2026-12-18',
+          stack: ['TDD', 'Git', 'Clean Code', 'Pair Programming'],
+          notes: '6-month full-time remote internship starting Jan 2027 for 2026 & 2027 grads with performance-based 6–8 LPA PPO conversion.',
+          source: 'NightOwlSchool Tracker',
+          url: 'https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch'
+        },
+        {
+          id: 'sw-merkle-backend',
+          company: 'Merkle Science',
+          title: 'Software Engineer Intern (Backend)',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-17',
+          stack: ['Python', 'Backend APIs', 'SQL', 'Fintech'],
+          notes: 'Final-year 2027 B.Tech/B.E. CS/IT students; backend APIs, blockchain & fintech data systems.',
+          source: 'NightOwlSchool Tracker',
+          url: 'https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch'
+        },
+        {
+          id: 'sw-ge-vernova',
+          company: 'GE Vernova',
+          title: 'Software Intern',
+          category: 'Software',
+          cycle: 'Summer 2027',
+          stated: false,
+          location: 'Chennai',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-17',
+          stack: ['Java', 'Python', 'C++', 'Systems'],
+          notes: '2027 batch energy tech systems software internship listed mid-Dec 2026.',
+          source: 'NightOwlSchool Tracker',
+          url: 'https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch'
+        },
+        {
+          id: 'sw-gokwik-sde',
+          company: 'GoKwik',
+          title: 'Intern - Software Development',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Gurugram',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-13',
+          stack: ['Node.js', 'Go', 'Backend', 'APIs'],
+          notes: 'Off-campus software development internship for 2027 batch in Gurugram.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sw-philips-sw',
+          company: 'Philips',
+          title: 'Software Intern',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru (KA)',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-08',
+          stack: ['C++', 'Python', 'Java', 'Healthcare Tech'],
+          notes: 'Off-cycle software engineering internship in Karnataka.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'sw-techolution-ai',
+          company: 'Techolution',
+          title: 'AI Full Stack Intern',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'India (Remote)',
+          workMode: 'Remote',
+          stipend: '—',
+          posted: '2026-12-10',
+          stack: ['React', 'Node.js', 'Python', 'LLMs'],
+          notes: 'Off-cycle AI full-stack internship open across India.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'sw-carousell-android',
+          company: 'Carousell',
+          title: 'Android Engineer Intern (6 Months)',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-10-14',
+          stack: ['Kotlin', 'Android', 'Mobile', 'Java'],
+          notes: '6-month off-cycle mobile engineering internship in Bengaluru.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'sw-wex-sde1',
+          company: 'WEX',
+          title: 'SDE 1 / Intern Track (AI/ML & Risk Tech)',
+          category: 'Software',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-18',
+          stack: ['Python', 'ML Pipelines', 'Backend', 'DART'],
+          notes: '2027 / freshers off-campus track in AI/ML & Risk Tech engineering.',
+          source: 'NightOwlSchool Tracker',
+          url: 'https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch'
+        },
+
+        // DATA & AI (8)
+        {
+          id: 'da-oliver-wyman',
+          company: 'Oliver Wyman',
+          title: 'Intern - Data Science',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Mumbai - Hiranandani',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-17',
+          stack: ['Python', 'Data Science', 'SQL', 'Modeling'],
+          notes: 'Off-cycle Data Science internship in Mumbai Hiranandani office.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-paypal-ds',
+          company: 'PayPal',
+          title: 'Data Science Intern',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Chennai (TN)',
+          workMode: 'Hybrid',
+          stipend: '—',
+          posted: '2026-12-15',
+          stack: ['Python', 'SQL', 'Machine Learning', 'Analytics'],
+          notes: 'Off-cycle Data Science internship in Tamil Nadu (Hybrid).',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-microsoft-as',
+          company: 'Microsoft',
+          title: 'Applied Sciences Intern',
+          category: 'Data & AI',
+          cycle: 'Summer 2027',
+          stated: true,
+          location: 'Bengaluru, Hyderabad, Gurugram',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-14',
+          stack: ['Python', 'PyTorch', 'Research', 'ML'],
+          notes: 'Applied Sciences & Research Sciences intern openings across India hubs.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'da-assurant-gsa',
+          company: 'Assurant',
+          title: 'Global Sourcing Analytics Intern',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'India Virtual',
+          workMode: 'Remote',
+          stipend: '—',
+          posted: '2026-12-16',
+          stack: ['SQL', 'Excel', 'Analytics', 'BI'],
+          notes: 'Virtual off-cycle analytics internship open across India.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-marsh-ds',
+          company: 'Marsh McLennan',
+          title: 'Intern - Data Science',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Mumbai',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-17',
+          stack: ['Python', 'Statistics', 'SQL', 'Risk Analytics'],
+          notes: 'Off-cycle Data Science internship in Mumbai.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-carousell-ds',
+          company: 'Carousell',
+          title: 'Data Scientist Intern',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-07',
+          stack: ['Python', 'SQL', 'Experimentation', 'ML'],
+          notes: 'Off-cycle Data Scientist internship in Bengaluru.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-genpact-analytics',
+          company: 'Genpact',
+          title: 'Tech / Analytics Intern',
+          category: 'Data & AI',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Noida',
+          workMode: 'Hybrid',
+          stipend: '—',
+          posted: '2026-12-23',
+          stack: ['SQL', 'Python', 'Power BI', 'Analytics'],
+          notes: 'Fresh December 2026 openings for 2027 batch engineering & MCA students in NCR.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'da-wayfair-ml',
+          company: 'Wayfair',
+          title: 'Machine Learning Intern',
+          category: 'Data & AI',
+          cycle: 'Summer 2027',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'Hybrid',
+          stipend: '—',
+          posted: '2026-11-25',
+          stack: ['Python', 'PyTorch', 'ML', 'SQL'],
+          notes: 'Off-campus Machine Learning internship for 2027 graduating batch.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+
+        // PRODUCT (8)
+        {
+          id: 'pm-volopay-fo',
+          company: 'VoloPay',
+          title: "Product Intern – Founder's Office",
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Remote',
+          workMode: 'Remote',
+          stipend: '₹25,000/mo',
+          posted: '2026-12-23',
+          stack: ['PRD', 'Analytics', 'Fintech', 'Roadmaps'],
+          notes: 'Remote Product Intern working directly with Founder’s Office; open to students & freshers.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-newton-school',
+          company: 'Newton School',
+          title: 'Product Intern',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '₹30,000/mo',
+          posted: '2026-12-21',
+          stack: ['Product Metrics', 'SQL', 'UX', 'EdTech'],
+          notes: 'Verified Product Intern role for students & freshers in Bengaluru.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-ixigo',
+          company: 'ixigo',
+          title: 'Product Intern',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Gurugram',
+          workMode: 'On-site',
+          stipend: '₹30k–35k/mo',
+          posted: '2026-12-11',
+          stack: ['User Research', 'Funnel Analytics', 'PRD'],
+          notes: 'Open to Batch 2026/2027/2028 students & freshers in Gurugram.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-procwing-ai',
+          company: 'ProcWing AI',
+          title: 'Product Intern (+PPO)',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru / Remote',
+          workMode: 'Hybrid',
+          stipend: '₹25k–30k/mo',
+          posted: '2026-12-09',
+          stack: ['GenAI', 'Product Strategy', 'Wireframing'],
+          notes: 'Hybrid Product Intern role with PPO conversion opportunity.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-livspace',
+          company: 'Livspace',
+          title: 'Product Intern',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '₹40k–50k/mo',
+          posted: '2026-12-01',
+          stack: ['Product Discovery', 'SQL', 'A/B Testing'],
+          notes: 'On-site Bengaluru Product Intern open to 2025–2028 batches.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-upstox-cx',
+          company: 'Upstox',
+          title: 'Product Intern - Customer Experience',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '₹50,000/mo',
+          posted: '2026-11-28',
+          stack: ['CX', 'Fintech', 'Metrics', 'PRDs'],
+          notes: 'Customer Experience product internship in Bengaluru.',
+          source: 'HireDoor',
+          url: 'https://hiredoor.in/roles/product-intern'
+        },
+        {
+          id: 'pm-enverus-genai',
+          company: 'Enverus',
+          title: 'Technical Product Intern – GenAI',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-11',
+          stack: ['GenAI', 'APIs', 'Product Specs', 'SQL'],
+          notes: 'Technical Product Management internship focused on GenAI workflows.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'pm-zycus',
+          company: 'Zycus Infotech',
+          title: 'Product Management Intern',
+          category: 'Product',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Maharashtra (MH)',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-02',
+          stack: ['B2B SaaS', 'Roadmaps', 'Agile', 'PRDs'],
+          notes: 'Off-cycle B2B SaaS Product Management internship in Maharashtra.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+
+        // CONSULTING (8)
+        {
+          id: 'con-deloitte-ft',
+          company: 'Deloitte',
+          title: 'Consultant Intern (Finance Transformation)',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-08',
+          stack: ['Anaplan', 'Case Study', 'Finance', 'Excel'],
+          notes: 'Finance Transformation & Business Finance consulting track in Bengaluru.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'con-ey-sat',
+          company: 'EY',
+          title: 'Industrial Trainee - SaT (Capital & Debt Advisory)',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Mumbai',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-12',
+          stack: ['Strategy', 'Valuation', 'Excel', 'M&A'],
+          notes: 'Strategy and Transactions (SaT) off-cycle advisory internship in Mumbai.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'con-kroll-restruct',
+          company: 'Kroll',
+          title: 'Intern, Restructuring Advisory',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'New Delhi',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-10',
+          stack: ['Financial Modeling', 'Advisory', 'Excel'],
+          notes: 'Off-cycle restructuring & advisory internship in New Delhi.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'con-bcg-analytics',
+          company: 'Boston Consulting Group',
+          title: 'Analytics Consulting Intern',
+          category: 'Consulting',
+          cycle: 'Summer 2027',
+          stated: false,
+          location: 'Chandigarh',
+          workMode: 'On-site',
+          stipend: '₹16,000/mo',
+          posted: '2026-12-19',
+          stack: ['Analytics', 'Case Prep', 'SQL', 'Strategy'],
+          notes: '2-month Analytics Consulting internship listed for students & freshers.',
+          source: 'MyInternships.in',
+          url: 'https://myinternships.in/internships/consulting'
+        },
+        {
+          id: 'con-nihilent-tech',
+          company: 'Nihilent',
+          title: 'Technology Consulting Intern',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Pune, Mumbai, Hyderabad',
+          workMode: 'On-site',
+          stipend: '₹20,000/mo',
+          posted: '2026-12-19',
+          stack: ['Tech Advisory', 'Cloud', 'Business Analysis'],
+          notes: '6-month Technology Consulting internship across Pune, Mumbai, and Hyderabad.',
+          source: 'MyInternships.in',
+          url: 'https://myinternships.in/internships/consulting'
+        },
+        {
+          id: 'con-cartesian-it',
+          company: 'Cartesian Consulting',
+          title: 'IT Consulting Intern',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Navi Mumbai',
+          workMode: 'On-site',
+          stipend: '₹24,000/mo',
+          posted: '2026-12-19',
+          stack: ['Analytics', 'SQL', 'Client Strategy', 'BI'],
+          notes: '4-month IT & analytics consulting internship in Navi Mumbai.',
+          source: 'MyInternships.in',
+          url: 'https://myinternships.in/internships/consulting'
+        },
+        {
+          id: 'con-a5e-remote',
+          company: 'A5E Consulting',
+          title: 'IT Consulting Intern',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Remote',
+          workMode: 'Remote',
+          stipend: '₹21,000/mo',
+          posted: '2026-12-19',
+          stack: ['ERP', 'Digital Transformation', 'Process Mapping'],
+          notes: '3-month remote IT consulting internship for students and freshers.',
+          source: 'MyInternships.in',
+          url: 'https://myinternships.in/internships/consulting'
+        },
+        {
+          id: 'con-huron-ai',
+          company: 'Huron Consulting',
+          title: 'AI Consulting Internship',
+          category: 'Consulting',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Gandhinagar',
+          workMode: 'On-site',
+          stipend: '₹15,000/mo',
+          posted: '2026-12-19',
+          stack: ['AI Strategy', 'Python', 'Advisory'],
+          notes: '3-month AI Consulting internship in Gandhinagar, Gujarat.',
+          source: 'MyInternships.in',
+          url: 'https://myinternships.in/internships/consulting'
+        },
+
+        // EXPANDED AI ENGINEER, DATA ANALYST, ML RESEARCH, DATA ENG & DEVOPS/SECURITY (14)
+        {
+          id: 'ai-philips-aieng',
+          company: 'Philips',
+          title: 'AI Engineer Intern',
+          category: 'Data & AI',
+          subrole: 'AI Engineer',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru (KA)',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-01',
+          stack: ['Python', 'LLMs', 'AI Engineering', 'PyTorch'],
+          notes: 'Off-cycle AI Engineer internship in Karnataka.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'ai-aryaxai-agent',
+          company: 'AryaXAI',
+          title: 'AI Agent Engineer Intern',
+          category: 'Data & AI',
+          subrole: 'AI Engineer',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Remote',
+          workMode: 'Remote',
+          stipend: '—',
+          posted: '2026-06-25',
+          stack: ['AI Agents', 'Python', 'LLMs', 'RAG'],
+          notes: 'Remote AI Agent Engineer internship for 2027 batch.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'ai-oneimpression-gen',
+          company: 'One Impression',
+          title: 'AI Generalist Intern',
+          category: 'Data & AI',
+          subrole: 'AI Engineer',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Remote',
+          workMode: 'Remote',
+          stipend: '—',
+          posted: '2026-11-12',
+          stack: ['GenAI', 'Automation', 'Python', 'LLMs'],
+          notes: 'Remote AI Generalist internship for 2027 batch.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'da-labcorp-analyst',
+          company: 'Labcorp',
+          title: 'Intern - Associate Data Analyst',
+          category: 'Data & AI',
+          subrole: 'Data Analyst',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru (KA)',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-04',
+          stack: ['SQL', 'Excel', 'Data Analysis', 'Python'],
+          notes: 'Off-cycle Associate Data Analyst internship in Karnataka.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-enverus-ba',
+          company: 'Enverus',
+          title: 'Intern - Business Analyst',
+          category: 'Data & AI',
+          subrole: 'Data Analyst',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru (KA)',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-18',
+          stack: ['SQL', 'BI', 'Excel', 'Analytics'],
+          notes: 'Off-cycle Business & Data Analyst internship in Karnataka.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india'
+        },
+        {
+          id: 'da-danfoss-bi',
+          company: 'Danfoss',
+          title: 'Software Intern (Data & Power BI)',
+          category: 'Data & AI',
+          subrole: 'Data Analyst',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Pune',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-10-26',
+          stack: ['Power BI', 'SQL', 'Data Analytics', 'Python'],
+          notes: 'Data & Power BI analytics internship in Pune.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'mlr-hpe-ailab',
+          company: 'Hewlett Packard Enterprise',
+          title: 'PhD / Research Intern - AI Research Lab',
+          category: 'Data & AI',
+          subrole: 'ML / Research',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-12',
+          stack: ['Deep Learning', 'PyTorch', 'Research', 'AI'],
+          notes: 'Off-cycle AI Research Lab internship in Bengaluru.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'mlr-apple-ads',
+          company: 'Apple',
+          title: 'PhD Intern, Apple Ads (Machine Learning)',
+          category: 'Data & AI',
+          subrole: 'ML / Research',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Hyderabad',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-09-20',
+          stack: ['Machine Learning', 'Python', 'Ads ML', 'Research'],
+          notes: 'Off-cycle Machine Learning research internship in Hyderabad.',
+          source: 'inroad',
+          url: 'https://www.the-inroad.com/off-cycle-internships/india'
+        },
+        {
+          id: 'mlr-marvell-ai',
+          company: 'Marvell',
+          title: 'Research Intern (PhD), Storage Systems for AI',
+          category: 'Data & AI',
+          subrole: 'ML / Research',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Hyderabad',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-10-04',
+          stack: ['AI Systems', 'C++', 'Research', 'Storage'],
+          notes: 'AI systems research internship in Hyderabad.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'de-atkins-dataeng',
+          company: 'AtkinsRéalis',
+          title: 'Data Engineering Intern',
+          category: 'Data & AI',
+          subrole: 'Data Engineering',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-03',
+          stack: ['Python', 'SQL', 'ETL', 'Data Pipelines'],
+          notes: 'Off-campus Data Engineering internship in Bengaluru.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'de-fogwing-de',
+          company: 'Fogwing',
+          title: 'Data Engineer Intern',
+          category: 'Data & AI',
+          subrole: 'Data Engineering',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: true,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-12-22',
+          stack: ['Python', 'SQL', 'Data Pipelines', 'Cloud'],
+          notes: 'Fresh December 2026 Data Engineer opening in Bengaluru.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sec-finacplus-devops',
+          company: 'FinacPlus',
+          title: 'DevOps Engineer – Intern',
+          category: 'Software',
+          subrole: 'DevOps & Security',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-11',
+          stack: ['Docker', 'CI/CD', 'AWS', 'Linux'],
+          notes: 'Off-campus DevOps engineering internship in Bengaluru.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sec-nestack-cyber',
+          company: 'Nestack Technologies',
+          title: 'Cybersecurity Intern',
+          category: 'Software',
+          subrole: 'DevOps & Security',
+          cycle: 'Winter / Off-Cycle 2026–27',
+          stated: false,
+          location: 'Hyderabad',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-11-24',
+          stack: ['Security', 'Networking', 'VAPT', 'Linux'],
+          notes: 'Off-campus Cybersecurity internship in Hyderabad.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        },
+        {
+          id: 'sec-rubrik-appsec',
+          company: 'Rubrik',
+          title: 'Application Security Intern',
+          category: 'Software',
+          subrole: 'DevOps & Security',
+          cycle: 'Summer 2027',
+          stated: false,
+          location: 'Bengaluru',
+          workMode: 'On-site',
+          stipend: '—',
+          posted: '2026-06-26',
+          stack: ['AppSec', 'Security', 'Python', 'Cloud'],
+          notes: 'Application Security off-campus internship in Bengaluru.',
+          source: 'CareersAt.Tech',
+          url: 'https://careersat.tech/jobs/batch/2027'
+        }
+      ];
+
+      const RADAR_DATA = [
+        { company: 'Rubrik', track: 'Software', lastDrop: '2026-11-27', window: 'Sep – Dec (Winter / Summer)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Amazon (ADCI)', track: 'Software', lastDrop: '2026-10-23', window: 'Oct – Jan (6M & Summer)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Incubyte', track: 'Software', lastDrop: '2026-12-18', window: 'Dec – Jan (6M Craftsperson)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Google India', track: 'Software', lastDrop: '2026-11-20', window: 'Sep – Jan (STEP / SWE)', confidence: 'typical window', status: 'Waiting' },
+        { company: 'Stripe', track: 'Software', lastDrop: '2026-10-28', window: 'Oct – Dec (New Grad & Intern)', confidence: 'typical window', status: 'Dropped' },
+        { company: 'Salesforce', track: 'Software', lastDrop: '2026-10-15', window: 'Jan Wave · Futureforce', confidence: 'typical window', status: 'Waiting' },
+        { company: 'Uber India', track: 'Software', lastDrop: '2026-10-10', window: 'Aug – Jan (UberStar / SWE)', confidence: 'typical window', status: 'Waiting' },
+        { company: 'TCS', track: 'Software', lastDrop: '2026-10-20', window: 'Rolling (NQT / HackQuest)', confidence: 'rolling', status: 'Open Now' },
+
+        { company: 'Microsoft', track: 'Data & AI', lastDrop: '2026-12-14', window: 'Aug – Jan (Applied Sciences)', confidence: 'verified', status: 'Open Now' },
+        { company: 'PayPal', track: 'Data & AI', lastDrop: '2026-12-15', window: 'Nov – Jan (Off-Cycle DS)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Oliver Wyman', track: 'Data & AI', lastDrop: '2026-12-17', window: 'Nov – Jan (Off-Cycle DS)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Marsh McLennan', track: 'Data & AI', lastDrop: '2026-12-17', window: 'Nov – Jan (Risk & DS)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Genpact', track: 'Data & AI', lastDrop: '2026-12-23', window: 'Rolling (NCR Tech/Analytics)', confidence: 'rolling', status: 'Open Now' },
+        { company: 'Wayfair', track: 'Data & AI', lastDrop: '2026-11-25', window: 'Oct – Jan (ML & SWE)', confidence: 'typical window', status: 'Open Now' },
+
+        { company: 'VoloPay', track: 'Product', lastDrop: '2026-12-23', window: 'Rolling (Founder’s Office)', confidence: 'rolling', status: 'Open Now' },
+        { company: 'ixigo', track: 'Product', lastDrop: '2026-12-11', window: 'Nov – Jan (Product Intern)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Livspace', track: 'Product', lastDrop: '2026-12-01', window: 'Nov – Feb (Product & Growth)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Upstox', track: 'Product', lastDrop: '2026-11-28', window: 'Nov – Jan (CX & Product)', confidence: 'typical window', status: 'Open Now' },
+        { company: 'Rapido', track: 'Product', lastDrop: '2026-10-22', window: 'Oct – Jan (APM / PM Intern)', confidence: 'typical window', status: 'Dropped' },
+        { company: 'Meesho', track: 'Product', lastDrop: '2026-11-15', window: 'Jan – Mar (Product & Analytics)', confidence: 'typical window', status: 'Waiting' },
+
+        { company: 'Deloitte USI', track: 'Consulting', lastDrop: '2026-11-08', window: 'Twice Yearly (Nov & Feb)', confidence: 'typical window', status: 'Open Now' },
+        { company: 'EY (SaT)', track: 'Consulting', lastDrop: '2026-12-12', window: 'Nov – Feb (Industrial Trainee)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Boston Consulting Group', track: 'Consulting', lastDrop: '2026-12-19', window: 'Dec – Feb (Analytics & Case)', confidence: 'verified', status: 'Open Now' },
+        { company: 'Kroll', track: 'Consulting', lastDrop: '2026-12-10', window: 'Oct – Jan (Advisory/Valuation)', confidence: 'verified', status: 'Open Now' }
+      ];
+
+      const STATUS_OPTIONS = ['Not Applied', 'Saved', 'Applied', 'OA / Case', 'Interview', 'Offer'];
+      const BADGE_PALETTE = ['#2563eb', '#4f46e5', '#0891b2', '#059669', '#7c3aed', '#db2777', '#d97706', '#0284c7'];
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function saveJSON(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {
+          // Storage disabled in sandbox; keep in-memory state working
+        }
+      }
+
+      const state = {
+        customRoles: loadJSON(STORAGE_KEY_CUSTOM, []),
+        tracking: loadJSON(STORAGE_KEY_TRACKING, {}),
+        filters: {
+          q: '',
+          category: 'all',
+          subrole: 'all',
+          cycle: 'all',
+          age: 'all',
+          statedOnly: false,
+          trackedOnly: false,
+          sort: 'newest'
+        },
+        radar: {
+          rq: '',
+          track: 'all'
+        },
+        activeDetailRoleId: null,
+        confirmClearPending: false,
+        feedConfig: loadJSON(STORAGE_KEY_FEED, { url: DEFAULT_ROLES_CSV_URL, radarUrl: DEFAULT_RADAR_CSV_URL, refreshMin: 15, mode: 'replace' }),
+        liveRoles: null,
+        liveRadar: null,
+        lastSyncLabel: '',
+        refreshTimerId: null
+      };
+
+      function getAllRoles() {
+        const base = state.liveRoles
+          ? (state.feedConfig.mode === 'merge' ? [...state.liveRoles, ...INITIAL_ROLES] : [...state.liveRoles])
+          : [...INITIAL_ROLES];
+        return [...state.customRoles, ...base];
+      }
+
+      function getAllRadar() {
+        return state.liveRadar && state.liveRadar.length ? state.liveRadar : RADAR_DATA;
+      }
+
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function hashColor(name) {
+        let h = 0;
+        for (let i = 0; i < name.length; i++) {
+          h = ((h << 5) - h) + name.charCodeAt(i);
+          h |= 0;
+        }
+        return BADGE_PALETTE[Math.abs(h) % BADGE_PALETTE.length];
+      }
+
+      function initials(name) {
+        const clean = name.replace(/[^a-zA-Z0-9\s]/g, '').trim();
+        const parts = clean.split(/\s+/).filter(Boolean);
+        if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+        return clean.slice(0, 2).toUpperCase() || 'IE';
+      }
+
+      function daysAgo(dateStr) {
+        const d = new Date(dateStr + 'T00:00:00Z');
+        if (isNaN(d.getTime())) return 999;
+        const diff = (ANCHOR_DATE - d) / (1000 * 60 * 60 * 24);
+        return Math.max(0, Math.floor(diff));
+      }
+
+      function inferSubrole(r) {
+        if (r.subrole) return r.subrole;
+        const t = (r.title || '').toLowerCase();
+        if (r.category === 'Product') return 'Product Management';
+        if (r.category === 'Consulting') return 'Consulting & Advisory';
+        if (t.includes('devops') || t.includes('security') || t.includes('cyber')) return 'DevOps & Security';
+        if (t.includes('data engineer')) return 'Data Engineering';
+        if (t.includes('research') || t.includes('applied science') || t.includes('machine learning') || t.includes('ml ')) return 'ML / Research';
+        if (t.includes('ai engineer') || t.includes('ai agent') || t.includes('ai generalist') || t.includes('ai full stack')) return 'AI Engineer';
+        if (t.includes('analyst') || t.includes('analytics') || t.includes('power bi')) return 'Data Analyst';
+        if (t.includes('data scien')) return 'Data Scientist';
+        return 'SDE / Full Stack';
+      }
+
+      function categoryPillClass(cat) {
+        if (cat === 'Software') return 'pill-cat-software';
+        if (cat === 'Data & AI') return 'pill-cat-data';
+        if (cat === 'Product') return 'pill-cat-product';
+        return 'pill-cat-consulting';
+      }
+
+      function getTrackedCount() {
+        return Object.values(state.tracking).filter(t => t && t.status && t.status !== 'Not Applied').length;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+      }
+
+      function updateMetricsAndCounts() {
+        const roles = getAllRoles();
+        const total = roles.length;
+        const flexible = roles.filter(r => r.workMode === 'Remote' || r.workMode === 'Hybrid').length;
+        const remoteOnly = roles.filter(r => r.workMode === 'Remote').length;
+
+        document.getElementById('metricActive').textContent = String(total);
+        document.getElementById('metricFlexible').textContent = String(flexible);
+        document.getElementById('metricRadar').textContent = String(getAllRadar().length);
+        const syncPrefix = state.liveRoles ? (state.lastSyncLabel || 'Live Feed') : 'Refreshed Hourly';
+        document.getElementById('livePillText').textContent = `${syncPrefix} · ${total} Open Roles`;
+        document.getElementById('trackerCount').textContent = String(getTrackedCount());
+
+        const counts = {
+          all: total,
+          Software: roles.filter(r => r.category === 'Software').length,
+          'Data & AI': roles.filter(r => r.category === 'Data & AI').length,
+          Product: roles.filter(r => r.category === 'Product').length,
+          Consulting: roles.filter(r => r.category === 'Consulting').length,
+          Remote: remoteOnly
+        };
+
+        document.querySelectorAll('[data-count]').forEach(span => {
+          const key = span.getAttribute('data-count');
+          if (key in counts) span.textContent = String(counts[key]);
+        });
+
+        const trackerBtn = document.getElementById('trackerQuickBtn');
+        trackerBtn.classList.toggle('active-tracker', state.filters.trackedOnly);
+      }
+
+      function getFilteredRoles() {
+        const q = state.filters.q.trim().toLowerCase();
+        const roles = getAllRoles().filter(r => {
+          if (state.filters.trackedOnly) {
+            const tr = state.tracking[r.id];
+            if (!tr || !tr.status || tr.status === 'Not Applied') return false;
+          }
+          if (state.filters.category === 'Remote') {
+            if (r.workMode !== 'Remote') return false;
+          } else if (state.filters.category !== 'all') {
+            if (r.category !== state.filters.category) return false;
+          }
+          if (state.filters.subrole !== 'all' && inferSubrole(r) !== state.filters.subrole) return false;
+          if (state.filters.cycle !== 'all' && r.cycle !== state.filters.cycle) return false;
+          if (state.filters.statedOnly && !r.stated) return false;
+          if (state.filters.age !== 'all') {
+            const maxDays = Number(state.filters.age);
+            if (daysAgo(r.posted) > maxDays) return false;
+          }
+          if (q) {
+            const hay = [r.company, r.title, r.category, inferSubrole(r), r.location, r.workMode, r.stipend, ...(r.stack || [])].join(' ').toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (state.filters.sort === 'company') {
+          roles.sort((a, b) => a.company.localeCompare(b.company));
+        } else if (state.filters.sort === 'stipend') {
+          roles.sort((a, b) => {
+            const aHas = a.stipend && a.stipend !== '—' ? 1 : 0;
+            const bHas = b.stipend && b.stipend !== '—' ? 1 : 0;
+            if (bHas !== aHas) return bHas - aHas;
+            return b.posted.localeCompare(a.posted);
+          });
+        } else {
+          roles.sort((a, b) => b.posted.localeCompare(a.posted));
+        }
+
+        return roles;
+      }
+
+      function hasActiveFilters() {
+        const f = state.filters;
+        return Boolean(f.q.trim() || f.category !== 'all' || f.subrole !== 'all' || f.cycle !== 'all' || f.age !== 'all' || f.statedOnly || f.trackedOnly || f.sort !== 'newest');
+      }
+
+      function renderRolesTable() {
+        const filtered = getFilteredRoles();
+        const tbody = document.getElementById('rolesTbody');
+        document.getElementById('actionCount').textContent = String(filtered.length);
+        document.getElementById('resetFiltersBtn').classList.toggle('visible', hasActiveFilters());
+        document.getElementById('clearSearchBtn').classList.toggle('visible', state.filters.q.length > 0);
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = `
+            <tr>
+              <td colspan="8">
+                <div class="empty-state">
+                  <p>No off-campus roles match your current filters.</p>
+                  <button type="button" class="nav-btn primary" id="emptyResetBtn">Clear all filters</button>
+                </div>
+              </td>
+            </tr>
+          `;
+          const emptyBtn = document.getElementById('emptyResetBtn');
+          if (emptyBtn) emptyBtn.addEventListener('click', resetAllFilters);
+          return;
+        }
+
+        tbody.innerHTML = filtered.map(r => {
+          const tr = state.tracking[r.id];
+          const status = tr && tr.status && tr.status !== 'Not Applied' ? tr.status : '';
+          const isSaved = Boolean(status);
+          const seasonText = r.stated ? r.cycle : `${r.cycle} ~`;
+          const seasonCls = r.stated ? 'pill-season-confirmed' : 'pill-season-est';
+          const workBadge = r.workMode === 'Remote'
+            ? '<span class="work-badge remote">Remote</span>'
+            : (r.workMode === 'Hybrid' ? '<span class="work-badge hybrid">Hybrid</span>' : '');
+          const stackHtml = (r.stack || []).map(tag => `<span class="stack-tag">${escapeHtml(tag)}</span>`).join('');
+          const stipendHtml = r.stipend && r.stipend !== '—'
+            ? `<span class="stipend-text">${escapeHtml(r.stipend)}</span>`
+            : `<span class="stipend-empty">—</span>`;
+
+          return `
+            <tr>
+              <td>
+                <div class="company-cell">
+                  <span class="company-badge" style="background:${hashColor(r.company)}">${escapeHtml(initials(r.company))}</span>
+                  <div class="company-name-wrap">
+                    <span class="company-name">${escapeHtml(r.company)}</span>
+                    ${status ? `<span class="track-status-chip">● ${escapeHtml(status)}</span>` : ''}
+                  </div>
+                </div>
+              </td>
+              <td>
+                <button type="button" class="role-title-btn" data-detail-id="${escapeHtml(r.id)}">
+                  <span>${escapeHtml(r.title)}</span>
+                  ${workBadge}
+                </button>
+                <div class="stack-list">${stackHtml}</div>
+              </td>
+              <td><span class="pill ${seasonCls}">${escapeHtml(seasonText)}</span></td>
+              <td><span class="pill ${categoryPillClass(r.category)}">${escapeHtml(r.category)}</span></td>
+              <td><div class="location-text">${escapeHtml(r.location)}</div></td>
+              <td>${stipendHtml}</td>
+              <td><span class="posted-text">${escapeHtml(r.posted)}</span></td>
+              <td>
+                <div class="action-cell">
+                  <button type="button" class="save-icon-btn ${isSaved ? 'saved' : ''}" data-save-id="${escapeHtml(r.id)}" title="${isSaved ? 'Tracked (' + escapeHtml(status) + ')' : 'Save role to tracker'}" aria-label="Save role">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                  </button>
+                  <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="apply-btn">Apply ↗</a>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function renderRadarTable() {
+        const rq = state.radar.rq.trim().toLowerCase();
+        const filtered = getAllRadar().filter(item => {
+          if (state.radar.track !== 'all' && item.track !== state.radar.track) return false;
+          if (rq) {
+            const hay = `${item.company} ${item.track} ${item.window} ${item.confidence} ${item.status}`.toLowerCase();
+            if (!hay.includes(rq)) return false;
+          }
+          return true;
+        });
+
+        document.getElementById('radarCount').textContent = String(filtered.length);
+        const tbody = document.getElementById('radarTbody');
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = `
+            <tr>
+              <td colspan="6">
+                <div class="empty-state" style="padding:30px 16px;">
+                  <p style="margin-bottom:0;">No radar companies match "${escapeHtml(state.radar.rq)}".</p>
+                </div>
+              </td>
+            </tr>
+          `;
+          return;
+        }
+
+        tbody.innerHTML = filtered.map(item => {
+          const confCls = item.confidence === 'verified'
+            ? 'pill-conf-verified'
+            : (item.confidence === 'typical window' ? 'pill-conf-typical' : 'pill-conf-rolling');
+          const statusCls = item.status === 'Open Now'
+            ? 'status-open'
+            : (item.status === 'Waiting' ? 'status-waiting' : 'status-dropped');
+          return `
+            <tr>
+              <td>
+                <div class="company-cell">
+                  <span class="company-badge" style="width:28px;height:28px;font-size:11px;background:${hashColor(item.company)}">${escapeHtml(initials(item.company))}</span>
+                  <span class="company-name">${escapeHtml(item.company)}</span>
+                </div>
+              </td>
+              <td><span class="pill ${categoryPillClass(item.track)}">${escapeHtml(item.track)}</span></td>
+              <td><span class="posted-text">${escapeHtml(item.lastDrop)}</span></td>
+              <td style="color:var(--text-secondary);font-size:13px;">${escapeHtml(item.window)}</td>
+              <td><span class="pill ${confCls}">${escapeHtml(item.confidence)}</span></td>
+              <td><span class="${statusCls}">${escapeHtml(item.status)}</span></td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function resetAllFilters() {
+        state.filters = {
+          q: '',
+          category: 'all',
+          subrole: 'all',
+          cycle: 'all',
+          age: 'all',
+          statedOnly: false,
+          trackedOnly: false,
+          sort: 'newest'
+        };
+        document.getElementById('q').value = '';
+        document.getElementById('subrole').value = 'all';
+        document.getElementById('cycle').value = 'all';
+        document.getElementById('age').value = 'all';
+        document.getElementById('sort').value = 'newest';
+        document.getElementById('stated').checked = false;
+        document.querySelectorAll('#categoryPills .cat-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.getAttribute('data-cat') === 'all');
+        });
+        updateMetricsAndCounts();
+        renderRolesTable();
+      }
+
+      function openDetailModal(roleId) {
+        const role = getAllRoles().find(r => r.id === roleId);
+        if (!role) return;
+        state.activeDetailRoleId = roleId;
+        const tr = state.tracking[roleId] || { status: 'Not Applied', notes: '' };
+
+        document.getElementById('detailCompanySub').textContent = `${role.company} · ${role.category} · Source: ${role.source || 'User Added'}`;
+        document.getElementById('detailModalTitle').textContent = role.title;
+
+        document.getElementById('detailMetaGrid').innerHTML = `
+          <div class="detail-meta-box">
+            <div class="detail-meta-label">Location &amp; Mode</div>
+            <div class="detail-meta-value">${escapeHtml(role.location)} (${escapeHtml(role.workMode)})</div>
+          </div>
+          <div class="detail-meta-box">
+            <div class="detail-meta-label">Stipend / Pay</div>
+            <div class="detail-meta-value">${escapeHtml(role.stipend || '—')}</div>
+          </div>
+          <div class="detail-meta-box">
+            <div class="detail-meta-label">Hiring Cycle</div>
+            <div class="detail-meta-value">${escapeHtml(role.stated ? role.cycle : role.cycle + ' ~')}</div>
+          </div>
+          <div class="detail-meta-box">
+            <div class="detail-meta-label">Posted Date</div>
+            <div class="detail-meta-value">${escapeHtml(role.posted)}</div>
+          </div>
+        `;
+
+        document.getElementById('detailStackList').innerHTML = (role.stack || []).map(tag => `<span class="stack-tag">${escapeHtml(tag)}</span>`).join('');
+        document.getElementById('detailNotesText').textContent = role.notes || 'Verify latest eligibility and role details on the official careers portal.';
+
+        const statusContainer = document.getElementById('statusChoices');
+        statusContainer.innerHTML = STATUS_OPTIONS.map(opt => `
+          <button type="button" class="status-choice-btn ${tr.status === opt ? 'active' : ''}" data-status-opt="${escapeHtml(opt)}">${escapeHtml(opt)}</button>
+        `).join('');
+
+        document.getElementById('userRoleNotes').value = tr.notes || '';
+        document.getElementById('detailApplyLink').href = role.url;
+        document.getElementById('detailModal').classList.add('open');
+      }
+
+      function closeDetailModal() {
+        document.getElementById('detailModal').classList.remove('open');
+        state.activeDetailRoleId = null;
+      }
+
+      function openAddModal() {
+        document.getElementById('addRoleForm').reset();
+        document.getElementById('addConfirmed').checked = true;
+        document.getElementById('addModal').classList.add('open');
+      }
+
+      function closeAddModal() {
+        document.getElementById('addModal').classList.remove('open');
+      }
+
+      // Event Wiring
+      document.getElementById('q').addEventListener('input', e => {
+        state.filters.q = e.target.value;
+        renderRolesTable();
+      });
+
+      document.getElementById('clearSearchBtn').addEventListener('click', () => {
+        state.filters.q = '';
+        document.getElementById('q').value = '';
+        renderRolesTable();
+      });
+
+      document.getElementById('subrole').addEventListener('change', e => {
+        state.filters.subrole = e.target.value;
+        renderRolesTable();
+      });
+
+      document.getElementById('cycle').addEventListener('change', e => {
+        state.filters.cycle = e.target.value;
+        renderRolesTable();
+      });
+
+      document.getElementById('age').addEventListener('change', e => {
+        state.filters.age = e.target.value;
+        renderRolesTable();
+      });
+
+      document.getElementById('sort').addEventListener('change', e => {
+        state.filters.sort = e.target.value;
+        renderRolesTable();
+      });
+
+      document.getElementById('stated').addEventListener('change', e => {
+        state.filters.statedOnly = e.target.checked;
+        renderRolesTable();
+      });
+
+      document.getElementById('resetFiltersBtn').addEventListener('click', resetAllFilters);
+
+      document.getElementById('categoryPills').addEventListener('click', e => {
+        const btn = e.target.closest('.cat-btn');
+        if (!btn) return;
+        state.filters.category = btn.getAttribute('data-cat');
+        state.filters.trackedOnly = false;
+        document.querySelectorAll('#categoryPills .cat-btn').forEach(b => b.classList.toggle('active', b === btn));
+        updateMetricsAndCounts();
+        renderRolesTable();
+      });
+
+      document.getElementById('trackerQuickBtn').addEventListener('click', () => {
+        state.filters.trackedOnly = !state.filters.trackedOnly;
+        updateMetricsAndCounts();
+        renderRolesTable();
+        if (state.filters.trackedOnly) {
+          document.getElementById('internshipsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Showing your saved & tracked roles');
+        }
+      });
+
+      document.getElementById('rolesTbody').addEventListener('click', e => {
+        const saveBtn = e.target.closest('[data-save-id]');
+        if (saveBtn) {
+          const id = saveBtn.getAttribute('data-save-id');
+          const cur = state.tracking[id];
+          if (cur && cur.status && cur.status !== 'Not Applied') {
+            state.tracking[id] = { ...cur, status: 'Not Applied' };
+            showToast('Removed from tracker');
+          } else {
+            state.tracking[id] = { ...(cur || {}), status: 'Saved', updatedAt: '2026-12-25' };
+            showToast('Saved to My Tracker');
+          }
+          saveJSON(STORAGE_KEY_TRACKING, state.tracking);
+          updateMetricsAndCounts();
+          renderRolesTable();
+          return;
+        }
+
+        const detailBtn = e.target.closest('[data-detail-id]');
+        if (detailBtn) {
+          openDetailModal(detailBtn.getAttribute('data-detail-id'));
+        }
+      });
+
+      // Detail Modal Events
+      document.getElementById('closeDetailModal').addEventListener('click', closeDetailModal);
+      document.getElementById('detailModal').addEventListener('click', e => {
+        if (e.target === document.getElementById('detailModal')) closeDetailModal();
+      });
+
+      document.getElementById('statusChoices').addEventListener('click', e => {
+        const btn = e.target.closest('[data-status-opt]');
+        if (!btn || !state.activeDetailRoleId) return;
+        const opt = btn.getAttribute('data-status-opt');
+        const notes = document.getElementById('userRoleNotes').value.trim();
+        state.tracking[state.activeDetailRoleId] = { status: opt, notes, updatedAt: '2026-12-25' };
+        saveJSON(STORAGE_KEY_TRACKING, state.tracking);
+        document.querySelectorAll('#statusChoices .status-choice-btn').forEach(b => b.classList.toggle('active', b === btn));
+        updateMetricsAndCounts();
+        renderRolesTable();
+        showToast(`Status updated: ${opt}`);
+      });
+
+      document.getElementById('saveRoleNoteBtn').addEventListener('click', () => {
+        if (!state.activeDetailRoleId) return;
+        const cur = state.tracking[state.activeDetailRoleId] || { status: 'Saved' };
+        const notes = document.getElementById('userRoleNotes').value.trim();
+        const status = cur.status === 'Not Applied' && notes ? 'Saved' : (cur.status || 'Saved');
+        state.tracking[state.activeDetailRoleId] = { status, notes, updatedAt: '2026-12-25' };
+        saveJSON(STORAGE_KEY_TRACKING, state.tracking);
+        updateMetricsAndCounts();
+        renderRolesTable();
+        showToast('Notes saved');
+        closeDetailModal();
+      });
+
+      // Add Role Modal Events
+      document.getElementById('openAddRoleBtn').addEventListener('click', openAddModal);
+      document.getElementById('closeAddModal').addEventListener('click', closeAddModal);
+      document.getElementById('cancelAddModal').addEventListener('click', closeAddModal);
+      document.getElementById('addModal').addEventListener('click', e => {
+        if (e.target === document.getElementById('addModal')) closeAddModal();
+      });
+
+      document.getElementById('addRoleForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const company = document.getElementById('addCompany').value.trim();
+        const title = document.getElementById('addTitle').value.trim();
+        const category = document.getElementById('addCategory').value;
+        const cycle = document.getElementById('addCycle').value;
+        const workMode = document.getElementById('addWorkMode').value;
+        const location = document.getElementById('addLocation').value.trim();
+        const stipend = document.getElementById('addStipend').value.trim() || '—';
+        const stackRaw = document.getElementById('addStack').value.trim();
+        const url = document.getElementById('addUrl').value.trim();
+        const stated = document.getElementById('addConfirmed').checked;
+
+        if (!company || !title || !location || !url) return;
+
+        const newRole = {
+          id: 'custom-' + Date.now(),
+          company,
+          title,
+          category,
+          cycle,
+          stated,
+          location,
+          workMode,
+          stipend,
+          posted: '2026-12-25',
+          stack: stackRaw ? stackRaw.split(',').map(s => s.trim()).filter(Boolean).slice(0, 6) : [category],
+          notes: 'Added manually to your Internship Engine.',
+          source: 'Custom Entry',
+          url
+        };
+
+        state.customRoles.unshift(newRole);
+        saveJSON(STORAGE_KEY_CUSTOM, state.customRoles);
+        closeAddModal();
+        updateMetricsAndCounts();
+        renderRolesTable();
+        showToast(`Added ${company} — ${title}`);
+      });
+
+      // Radar Events
+      document.getElementById('rq').addEventListener('input', e => {
+        state.radar.rq = e.target.value;
+        renderRadarTable();
+      });
+
+      document.getElementById('radarTrackPills').addEventListener('click', e => {
+        const btn = e.target.closest('.cat-btn');
+        if (!btn) return;
+        state.radar.track = btn.getAttribute('data-rtrack');
+        document.querySelectorAll('#radarTrackPills .cat-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderRadarTable();
+      });
+
+      // Export & Clear Footer Actions
+      document.getElementById('exportDataBtn').addEventListener('click', () => {
+        const payload = {
+          exportedAt: new Date().toISOString(),
+          tracking: state.tracking,
+          customRoles: state.customRoles
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'internship-engine-tracker.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Exported tracker JSON');
+      });
+
+      document.getElementById('clearTrackerBtn').addEventListener('click', () => {
+        const btn = document.getElementById('clearTrackerBtn');
+        if (!state.confirmClearPending) {
+          state.confirmClearPending = true;
+          btn.textContent = 'Click again to confirm reset';
+          setTimeout(() => {
+            state.confirmClearPending = false;
+            btn.textContent = 'Clear Saved Data';
+          }, 4000);
+          return;
+        }
+        state.confirmClearPending = false;
+        btn.textContent = 'Clear Saved Data';
+        state.tracking = {};
+        state.customRoles = [];
+        saveJSON(STORAGE_KEY_TRACKING, {});
+        saveJSON(STORAGE_KEY_CUSTOM, []);
+        state.filters.trackedOnly = false;
+        updateMetricsAndCounts();
+        renderRolesTable();
+        showToast('Cleared saved tracker & custom roles');
+      });
+
+      // Live Feed CSV / JSON Parser & Sync
+      function parseCsvRows(text) {
+        const rows = [];
+        let row = [];
+        let field = '';
+        let inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          const next = text[i + 1];
+          if (inQuotes) {
+            if (ch === '"' && next === '"') {
+              field += '"';
+              i++;
+            } else if (ch === '"') {
+              inQuotes = false;
+            } else {
+              field += ch;
+            }
+          } else if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ',') {
+            row.push(field.trim());
+            field = '';
+          } else if (ch === '\n' || ch === '\r') {
+            if (ch === '\r' && next === '\n') i++;
+            row.push(field.trim());
+            if (row.some(c => c.length > 0)) rows.push(row);
+            row = [];
+            field = '';
+          } else {
+            field += ch;
+          }
+        }
+        if (field.length > 0 || row.length > 0) {
+          row.push(field.trim());
+          if (row.some(c => c.length > 0)) rows.push(row);
+        }
+        if (rows.length < 2) return [];
+        const headers = rows[0].map(h => h.toLowerCase().replace(/[^a-z0-9]/g, ''));
+        return rows.slice(1).map(cols => {
+          const obj = {};
+          headers.forEach((h, j) => { obj[h] = cols[j] || ''; });
+          return obj;
+        });
+      }
+
+      function parseRadarCsv(text) {
+        return parseCsvRows(text).map(o => ({
+          company: o.company || '',
+          track: normalizeCategory(o.track || o.category || 'Software'),
+          lastDrop: o.lastdrop || '',
+          window: o.window || '',
+          confidence: o.confidence || 'rolling',
+          status: o.status || 'Waiting'
+        })).filter(r => r.company);
+      }
+
+      function parseCsv(text) {
+        const rows = [];
+        let row = [];
+        let field = '';
+        let inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          const next = text[i + 1];
+          if (inQuotes) {
+            if (ch === '"' && next === '"') {
+              field += '"';
+              i++;
+            } else if (ch === '"') {
+              inQuotes = false;
+            } else {
+              field += ch;
+            }
+          } else if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ',') {
+            row.push(field.trim());
+            field = '';
+          } else if (ch === '\n' || ch === '\r') {
+            if (ch === '\r' && next === '\n') i++;
+            row.push(field.trim());
+            if (row.some(c => c.length > 0)) rows.push(row);
+            row = [];
+            field = '';
+          } else {
+            field += ch;
+          }
+        }
+        if (field.length > 0 || row.length > 0) {
+          row.push(field.trim());
+          if (row.some(c => c.length > 0)) rows.push(row);
+        }
+        if (rows.length < 2) return [];
+        const headers = rows[0].map(h => h.toLowerCase().replace(/[^a-z0-9]/g, ''));
+        return rows.slice(1).map((cols, idx) => {
+          const obj = {};
+          headers.forEach((h, j) => { obj[h] = cols[j] || ''; });
+          return normalizeRole(obj, idx);
+        }).filter(r => r.company && r.title);
+      }
+
+      function normalizeCategory(raw) {
+        const v = String(raw || '').toLowerCase();
+        if (v.includes('data') || v.includes('ml') || v.includes('ai') || v.includes('analyt')) return 'Data & AI';
+        if (v.includes('prod') || v.includes('pm')) return 'Product';
+        if (v.includes('consult') || v.includes('advis') || v.includes('strat')) return 'Consulting';
+        return 'Software';
+      }
+
+      function normalizeRole(obj, idx) {
+        const stackVal = Array.isArray(obj.stack)
+          ? obj.stack
+          : String(obj.stack || obj.skills || '').split(/[;|,]/).map(s => s.trim()).filter(Boolean);
+        const wmRaw = String(obj.workmode || obj.workMode || obj.mode || 'On-site').toLowerCase();
+        const workMode = wmRaw.includes('remote') ? 'Remote' : (wmRaw.includes('hybrid') ? 'Hybrid' : 'On-site');
+        const statedRaw = String(obj.stated != null ? obj.stated : 'true').toLowerCase();
+        const stated = statedRaw !== 'false' && statedRaw !== '0' && statedRaw !== 'no' && statedRaw !== 'estimated';
+        return {
+          id: obj.id || ('feed-' + idx + '-' + String(obj.company || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10)),
+          company: obj.company || '',
+          title: obj.title || obj.role || '',
+          category: normalizeCategory(obj.category || obj.track),
+          subrole: obj.subrole || obj.specialization || '',
+          cycle: obj.cycle || obj.season || 'Winter / Off-Cycle 2026–27',
+          stated,
+          location: obj.location || (workMode === 'Remote' ? 'Remote' : 'India'),
+          workMode,
+          stipend: obj.stipend || obj.pay || '—',
+          posted: obj.posted || obj.date || '2026-12-25',
+          stack: stackVal.length ? stackVal.slice(0, 6) : [normalizeCategory(obj.category || obj.track)],
+          notes: obj.notes || obj.eligibility || 'Synced from live feed.',
+          source: obj.source || 'Live Feed',
+          url: obj.url || obj.applyurl || obj.link || '#'
+        };
+      }
+
+      function setFeedStatus(msg, kind) {
+        const box = document.getElementById('feedStatusBox');
+        const span = document.getElementById('feedStatusMsg');
+        box.classList.remove('ok', 'err');
+        if (kind) box.classList.add(kind);
+        span.textContent = msg;
+      }
+
+      function scheduleAutoRefresh() {
+        if (state.refreshTimerId) {
+          clearInterval(state.refreshTimerId);
+          state.refreshTimerId = null;
+        }
+        const mins = Number(state.feedConfig.refreshMin || 0);
+        if (mins > 0 && state.feedConfig.url) {
+          state.refreshTimerId = setInterval(() => {
+            syncFromFeed(state.feedConfig.url, true, state.feedConfig.radarUrl);
+          }, mins * 60 * 1000);
+        }
+      }
+
+      async function syncFromFeed(url, silent, radarUrl) {
+        if (!url) return false;
+        const isRelativeApi = url.startsWith('/api/');
+        if (!isRelativeApi && !url.startsWith('https://')) {
+          setFeedStatus('Feed URL must start with https://', 'err');
+          if (!silent) showToast('Feed URL must use https://');
+          return false;
+        }
+        if (!silent) setFeedStatus('Syncing feed...', '');
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const contentType = (res.headers.get('content-type') || '').toLowerCase();
+          const text = await res.text();
+          let parsedRoles = [];
+          let parsedRadar = null;
+
+          if (contentType.includes('json') || text.trim().startsWith('{') || text.trim().startsWith('[')) {
+            const data = JSON.parse(text);
+            const arr = Array.isArray(data) ? data : (Array.isArray(data.roles) ? data.roles : []);
+            parsedRoles = arr.map((r, i) => normalizeRole(r, i)).filter(r => r.company && r.title);
+            if (!Array.isArray(data) && Array.isArray(data.radar)) {
+              parsedRadar = data.radar;
+            }
+          } else {
+            parsedRoles = parseCsv(text);
+          }
+
+          if (!parsedRoles.length) {
+            throw new Error('No valid rows found (expected company & title columns).');
+          }
+
+          if (!parsedRadar && radarUrl && radarUrl.startsWith('https://')) {
+            try {
+              const rRes = await fetch(radarUrl, { cache: 'no-store' });
+              if (rRes.ok) {
+                const rParsed = parseRadarCsv(await rRes.text());
+                if (rParsed.length) parsedRadar = rParsed;
+              }
+            } catch (re) {
+              // Keep existing radar data if radar CSV fails
+            }
+          }
+
+          state.liveRoles = parsedRoles;
+          if (parsedRadar) state.liveRadar = parsedRadar;
+          const nowStr = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+          state.lastSyncLabel = 'Live Synced ' + nowStr;
+          updateMetricsAndCounts();
+          renderRolesTable();
+          renderRadarTable();
+          setFeedStatus(`Connected · Synced ${parsedRoles.length} roles at ${nowStr}`, 'ok');
+          if (!silent) showToast(`Synced ${parsedRoles.length} roles from live feed`);
+          return true;
+        } catch (err) {
+          setFeedStatus(`Could not load feed (${err.message}). Keeping current roles.`, 'err');
+          if (!silent) showToast('Feed sync failed — check URL & CORS');
+          return false;
+        }
+      }
+
+      function openFeedModal() {
+        document.getElementById('feedUrlInput').value = state.feedConfig.url || '';
+        document.getElementById('radarUrlInput').value = state.feedConfig.radarUrl || '';
+        document.getElementById('feedRefreshSelect').value = String(state.feedConfig.refreshMin || 0);
+        document.getElementById('feedModeSelect').value = state.feedConfig.mode || 'replace';
+        if (state.liveRoles) {
+          setFeedStatus(`Connected · ${state.liveRoles.length} live roles (${state.lastSyncLabel})`, 'ok');
+        } else {
+          setFeedStatus(`Using built-in Dec 2026 verified snapshot (${INITIAL_ROLES.length} roles).`, '');
+        }
+        document.getElementById('feedModal').classList.add('open');
+      }
+
+      function closeFeedModal() {
+        document.getElementById('feedModal').classList.remove('open');
+      }
+
+      document.getElementById('openFeedModalBtn').addEventListener('click', openFeedModal);
+      document.getElementById('closeFeedModal').addEventListener('click', closeFeedModal);
+      document.getElementById('cancelFeedModal').addEventListener('click', closeFeedModal);
+      document.getElementById('feedModal').addEventListener('click', e => {
+        if (e.target === document.getElementById('feedModal')) closeFeedModal();
+      });
+
+      document.getElementById('feedSettingsForm').addEventListener('submit', async e => {
+        e.preventDefault();
+        const url = document.getElementById('feedUrlInput').value.trim();
+        const radarUrl = document.getElementById('radarUrlInput').value.trim();
+        const refreshMin = Number(document.getElementById('feedRefreshSelect').value || 0);
+        const mode = document.getElementById('feedModeSelect').value || 'replace';
+        state.feedConfig = { url, radarUrl, refreshMin, mode };
+        saveJSON(STORAGE_KEY_FEED, state.feedConfig);
+        if (!url) {
+          state.liveRoles = null;
+          state.liveRadar = null;
+          scheduleAutoRefresh();
+          updateMetricsAndCounts();
+          renderRolesTable();
+          renderRadarTable();
+          setFeedStatus(`Reverted to built-in snapshot (${INITIAL_ROLES.length} roles).`, '');
+          showToast('Reverted to built-in roles');
+          return;
+        }
+        const ok = await syncFromFeed(url, false, radarUrl);
+        if (ok) scheduleAutoRefresh();
+      });
+
+      document.getElementById('revertFeedBtn').addEventListener('click', () => {
+        state.feedConfig = { url: '', radarUrl: '', refreshMin: 0, mode: 'replace' };
+        state.liveRoles = null;
+        state.liveRadar = null;
+        saveJSON(STORAGE_KEY_FEED, state.feedConfig);
+        scheduleAutoRefresh();
+        document.getElementById('feedUrlInput').value = '';
+        document.getElementById('radarUrlInput').value = '';
+        document.getElementById('feedRefreshSelect').value = '0';
+        updateMetricsAndCounts();
+        renderRolesTable();
+        renderRadarTable();
+        setFeedStatus(`Reverted to built-in snapshot (${INITIAL_ROLES.length} roles).`, '');
+        showToast('Reverted to built-in roles');
+      });
+
+      document.getElementById('copyHeadersBtn').addEventListener('click', () => {
+        const headers = 'company,title,category,cycle,stated,location,workMode,stipend,posted,stack,notes,source,url';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(headers).then(() => showToast('Copied CSV headers')).catch(() => {
+            fallbackCopy(headers);
+          });
+        } else {
+          fallbackCopy(headers);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Copied CSV headers'); } catch (e) {}
+        ta.remove();
+      }
+
+      document.getElementById('downloadCsvTemplateBtn').addEventListener('click', () => {
+        const cols = ['company','title','category','cycle','stated','location','workMode','stipend','posted','stack','notes','source','url'];
+        const csvEscape = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+        const lines = [cols.join(',')].concat(INITIAL_ROLES.map(r => [
+          r.company, r.title, r.category, r.cycle, r.stated ? 'true' : 'false',
+          r.location, r.workMode, r.stipend, r.posted, (r.stack || []).join('; '),
+          r.notes, r.source, r.url
+        ].map(csvEscape).join(',')));
+        const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'internships-sheet-template.csv';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Downloaded Google Sheet CSV template');
+      });
+
+      // Escape closes modals
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          closeDetailModal();
+          closeAddModal();
+          closeFeedModal();
+        }
+      });
+
+      // Auto-sync if deployed on Vercel with ?feed= or saved HTTPS feed URL
+      (function initLiveFeed() {
+        const params = new URLSearchParams(window.location.search || '');
+        const queryFeed = params.get('feed');
+        if (queryFeed && queryFeed.startsWith('https://')) {
+          state.feedConfig.url = queryFeed;
+          syncFromFeed(queryFeed, true, state.feedConfig.radarUrl);
+        } else if (document.documentElement.getAttribute('data-vercel-api') === 'true') {
+          syncFromFeed('/api/internships', true);
+          scheduleAutoRefresh();
+        } else if (state.feedConfig.url && state.feedConfig.url.startsWith('https://')) {
+          syncFromFeed(state.feedConfig.url, true, state.feedConfig.radarUrl);
+          scheduleAutoRefresh();
+        }
+      })();
+
+      // Initial render
+      updateMetricsAndCounts();
+      renderRolesTable();
+      renderRadarTable();
+    })();
+  </script>
+</body>
+</html>
