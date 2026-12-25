@@ -1,0 +1,1214 @@
+{
+  "updatedAt": "2026-12-25T00:00:00Z",
+  "roles": [
+    {
+      "id": "sw-rubrik-ui",
+      "company": "Rubrik",
+      "title": "Software Engineer (UI) - Winter Intern",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-27",
+      "stack": [
+        "React",
+        "TypeScript",
+        "UI",
+        "DSA"
+      ],
+      "notes": "2027 batch off-campus winter internship focused on frontend architecture and UI engineering.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sw-amazon-sde",
+      "company": "Amazon (ADCI)",
+      "title": "SDE I Intern (University Talent)",
+      "category": "Software",
+      "cycle": "Summer 2027",
+      "stated": false,
+      "location": "Bengaluru, Chennai, Hyderabad",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-10-23",
+      "stack": [
+        "DSA",
+        "Java",
+        "C++",
+        "OOD"
+      ],
+      "notes": "Eligible for 2027/2028 batches. High-bar DSA, Object-Oriented Design, and distributed systems fundamentals.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sw-incubyte-craft",
+      "company": "Incubyte",
+      "title": "Software Craftsperson Internship",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Remote",
+      "workMode": "Remote",
+      "stipend": "6–8 LPA PPO",
+      "posted": "2026-12-18",
+      "stack": [
+        "TDD",
+        "Git",
+        "Clean Code",
+        "Pair Programming"
+      ],
+      "notes": "6-month full-time remote internship starting Jan 2027 for 2026 & 2027 grads with performance-based 6–8 LPA PPO conversion.",
+      "source": "NightOwlSchool Tracker",
+      "url": "https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch"
+    },
+    {
+      "id": "sw-merkle-backend",
+      "company": "Merkle Science",
+      "title": "Software Engineer Intern (Backend)",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-17",
+      "stack": [
+        "Python",
+        "Backend APIs",
+        "SQL",
+        "Fintech"
+      ],
+      "notes": "Final-year 2027 B.Tech/B.E. CS/IT students; backend APIs, blockchain & fintech data systems.",
+      "source": "NightOwlSchool Tracker",
+      "url": "https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch"
+    },
+    {
+      "id": "sw-ge-vernova",
+      "company": "GE Vernova",
+      "title": "Software Intern",
+      "category": "Software",
+      "cycle": "Summer 2027",
+      "stated": false,
+      "location": "Chennai",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-17",
+      "stack": [
+        "Java",
+        "Python",
+        "C++",
+        "Systems"
+      ],
+      "notes": "2027 batch energy tech systems software internship listed mid-Dec 2026.",
+      "source": "NightOwlSchool Tracker",
+      "url": "https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch"
+    },
+    {
+      "id": "sw-gokwik-sde",
+      "company": "GoKwik",
+      "title": "Intern - Software Development",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Gurugram",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-13",
+      "stack": [
+        "Node.js",
+        "Go",
+        "Backend",
+        "APIs"
+      ],
+      "notes": "Off-campus software development internship for 2027 batch in Gurugram.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sw-philips-sw",
+      "company": "Philips",
+      "title": "Software Intern",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru (KA)",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-08",
+      "stack": [
+        "C++",
+        "Python",
+        "Java",
+        "Healthcare Tech"
+      ],
+      "notes": "Off-cycle software engineering internship in Karnataka.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "sw-techolution-ai",
+      "company": "Techolution",
+      "title": "AI Full Stack Intern",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "India (Remote)",
+      "workMode": "Remote",
+      "stipend": "—",
+      "posted": "2026-12-10",
+      "stack": [
+        "React",
+        "Node.js",
+        "Python",
+        "LLMs"
+      ],
+      "notes": "Off-cycle AI full-stack internship open across India.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "sw-carousell-android",
+      "company": "Carousell",
+      "title": "Android Engineer Intern (6 Months)",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-10-14",
+      "stack": [
+        "Kotlin",
+        "Android",
+        "Mobile",
+        "Java"
+      ],
+      "notes": "6-month off-cycle mobile engineering internship in Bengaluru.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "sw-wex-sde1",
+      "company": "WEX",
+      "title": "SDE 1 / Intern Track (AI/ML & Risk Tech)",
+      "category": "Software",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-18",
+      "stack": [
+        "Python",
+        "ML Pipelines",
+        "Backend",
+        "DART"
+      ],
+      "notes": "2027 / freshers off-campus track in AI/ML & Risk Tech engineering.",
+      "source": "NightOwlSchool Tracker",
+      "url": "https://nightowlschool.com/learn/india-tech-off-campus-internship-hiring-december-2026-2027-2028-batch"
+    },
+    {
+      "id": "da-oliver-wyman",
+      "company": "Oliver Wyman",
+      "title": "Intern - Data Science",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Mumbai - Hiranandani",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-17",
+      "stack": [
+        "Python",
+        "Data Science",
+        "SQL",
+        "Modeling"
+      ],
+      "notes": "Off-cycle Data Science internship in Mumbai Hiranandani office.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-paypal-ds",
+      "company": "PayPal",
+      "title": "Data Science Intern",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Chennai (TN)",
+      "workMode": "Hybrid",
+      "stipend": "—",
+      "posted": "2026-12-15",
+      "stack": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Analytics"
+      ],
+      "notes": "Off-cycle Data Science internship in Tamil Nadu (Hybrid).",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-microsoft-as",
+      "company": "Microsoft",
+      "title": "Applied Sciences Intern",
+      "category": "Data & AI",
+      "cycle": "Summer 2027",
+      "stated": true,
+      "location": "Bengaluru, Hyderabad, Gurugram",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-14",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Research",
+        "ML"
+      ],
+      "notes": "Applied Sciences & Research Sciences intern openings across India hubs.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "da-assurant-gsa",
+      "company": "Assurant",
+      "title": "Global Sourcing Analytics Intern",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "India Virtual",
+      "workMode": "Remote",
+      "stipend": "—",
+      "posted": "2026-12-16",
+      "stack": [
+        "SQL",
+        "Excel",
+        "Analytics",
+        "BI"
+      ],
+      "notes": "Virtual off-cycle analytics internship open across India.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-marsh-ds",
+      "company": "Marsh McLennan",
+      "title": "Intern - Data Science",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Mumbai",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-17",
+      "stack": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Risk Analytics"
+      ],
+      "notes": "Off-cycle Data Science internship in Mumbai.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-carousell-ds",
+      "company": "Carousell",
+      "title": "Data Scientist Intern",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-07",
+      "stack": [
+        "Python",
+        "SQL",
+        "Experimentation",
+        "ML"
+      ],
+      "notes": "Off-cycle Data Scientist internship in Bengaluru.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-genpact-analytics",
+      "company": "Genpact",
+      "title": "Tech / Analytics Intern",
+      "category": "Data & AI",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Noida",
+      "workMode": "Hybrid",
+      "stipend": "—",
+      "posted": "2026-12-23",
+      "stack": [
+        "SQL",
+        "Python",
+        "Power BI",
+        "Analytics"
+      ],
+      "notes": "Fresh December 2026 openings for 2027 batch engineering & MCA students in NCR.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "da-wayfair-ml",
+      "company": "Wayfair",
+      "title": "Machine Learning Intern",
+      "category": "Data & AI",
+      "cycle": "Summer 2027",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "stipend": "—",
+      "posted": "2026-11-25",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "ML",
+        "SQL"
+      ],
+      "notes": "Off-campus Machine Learning internship for 2027 graduating batch.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "pm-volopay-fo",
+      "company": "VoloPay",
+      "title": "Product Intern – Founder's Office",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Remote",
+      "workMode": "Remote",
+      "stipend": "₹25,000/mo",
+      "posted": "2026-12-23",
+      "stack": [
+        "PRD",
+        "Analytics",
+        "Fintech",
+        "Roadmaps"
+      ],
+      "notes": "Remote Product Intern working directly with Founder’s Office; open to students & freshers.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-newton-school",
+      "company": "Newton School",
+      "title": "Product Intern",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "₹30,000/mo",
+      "posted": "2026-12-21",
+      "stack": [
+        "Product Metrics",
+        "SQL",
+        "UX",
+        "EdTech"
+      ],
+      "notes": "Verified Product Intern role for students & freshers in Bengaluru.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-ixigo",
+      "company": "ixigo",
+      "title": "Product Intern",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Gurugram",
+      "workMode": "On-site",
+      "stipend": "₹30k–35k/mo",
+      "posted": "2026-12-11",
+      "stack": [
+        "User Research",
+        "Funnel Analytics",
+        "PRD"
+      ],
+      "notes": "Open to Batch 2026/2027/2028 students & freshers in Gurugram.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-procwing-ai",
+      "company": "ProcWing AI",
+      "title": "Product Intern (+PPO)",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru / Remote",
+      "workMode": "Hybrid",
+      "stipend": "₹25k–30k/mo",
+      "posted": "2026-12-09",
+      "stack": [
+        "GenAI",
+        "Product Strategy",
+        "Wireframing"
+      ],
+      "notes": "Hybrid Product Intern role with PPO conversion opportunity.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-livspace",
+      "company": "Livspace",
+      "title": "Product Intern",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "₹40k–50k/mo",
+      "posted": "2026-12-01",
+      "stack": [
+        "Product Discovery",
+        "SQL",
+        "A/B Testing"
+      ],
+      "notes": "On-site Bengaluru Product Intern open to 2025–2028 batches.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-upstox-cx",
+      "company": "Upstox",
+      "title": "Product Intern - Customer Experience",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "₹50,000/mo",
+      "posted": "2026-11-28",
+      "stack": [
+        "CX",
+        "Fintech",
+        "Metrics",
+        "PRDs"
+      ],
+      "notes": "Customer Experience product internship in Bengaluru.",
+      "source": "HireDoor",
+      "url": "https://hiredoor.in/roles/product-intern"
+    },
+    {
+      "id": "pm-enverus-genai",
+      "company": "Enverus",
+      "title": "Technical Product Intern – GenAI",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-11",
+      "stack": [
+        "GenAI",
+        "APIs",
+        "Product Specs",
+        "SQL"
+      ],
+      "notes": "Technical Product Management internship focused on GenAI workflows.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "pm-zycus",
+      "company": "Zycus Infotech",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Maharashtra (MH)",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-02",
+      "stack": [
+        "B2B SaaS",
+        "Roadmaps",
+        "Agile",
+        "PRDs"
+      ],
+      "notes": "Off-cycle B2B SaaS Product Management internship in Maharashtra.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "con-deloitte-ft",
+      "company": "Deloitte",
+      "title": "Consultant Intern (Finance Transformation)",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-08",
+      "stack": [
+        "Anaplan",
+        "Case Study",
+        "Finance",
+        "Excel"
+      ],
+      "notes": "Finance Transformation & Business Finance consulting track in Bengaluru.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "con-ey-sat",
+      "company": "EY",
+      "title": "Industrial Trainee - SaT (Capital & Debt Advisory)",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Mumbai",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-12",
+      "stack": [
+        "Strategy",
+        "Valuation",
+        "Excel",
+        "M&A"
+      ],
+      "notes": "Strategy and Transactions (SaT) off-cycle advisory internship in Mumbai.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "con-kroll-restruct",
+      "company": "Kroll",
+      "title": "Intern, Restructuring Advisory",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "New Delhi",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-10",
+      "stack": [
+        "Financial Modeling",
+        "Advisory",
+        "Excel"
+      ],
+      "notes": "Off-cycle restructuring & advisory internship in New Delhi.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "con-bcg-analytics",
+      "company": "Boston Consulting Group",
+      "title": "Analytics Consulting Intern",
+      "category": "Consulting",
+      "cycle": "Summer 2027",
+      "stated": false,
+      "location": "Chandigarh",
+      "workMode": "On-site",
+      "stipend": "₹16,000/mo",
+      "posted": "2026-12-19",
+      "stack": [
+        "Analytics",
+        "Case Prep",
+        "SQL",
+        "Strategy"
+      ],
+      "notes": "2-month Analytics Consulting internship listed for students & freshers.",
+      "source": "MyInternships.in",
+      "url": "https://myinternships.in/internships/consulting"
+    },
+    {
+      "id": "con-nihilent-tech",
+      "company": "Nihilent",
+      "title": "Technology Consulting Intern",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Pune, Mumbai, Hyderabad",
+      "workMode": "On-site",
+      "stipend": "₹20,000/mo",
+      "posted": "2026-12-19",
+      "stack": [
+        "Tech Advisory",
+        "Cloud",
+        "Business Analysis"
+      ],
+      "notes": "6-month Technology Consulting internship across Pune, Mumbai, and Hyderabad.",
+      "source": "MyInternships.in",
+      "url": "https://myinternships.in/internships/consulting"
+    },
+    {
+      "id": "con-cartesian-it",
+      "company": "Cartesian Consulting",
+      "title": "IT Consulting Intern",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Navi Mumbai",
+      "workMode": "On-site",
+      "stipend": "₹24,000/mo",
+      "posted": "2026-12-19",
+      "stack": [
+        "Analytics",
+        "SQL",
+        "Client Strategy",
+        "BI"
+      ],
+      "notes": "4-month IT & analytics consulting internship in Navi Mumbai.",
+      "source": "MyInternships.in",
+      "url": "https://myinternships.in/internships/consulting"
+    },
+    {
+      "id": "con-a5e-remote",
+      "company": "A5E Consulting",
+      "title": "IT Consulting Intern",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Remote",
+      "workMode": "Remote",
+      "stipend": "₹21,000/mo",
+      "posted": "2026-12-19",
+      "stack": [
+        "ERP",
+        "Digital Transformation",
+        "Process Mapping"
+      ],
+      "notes": "3-month remote IT consulting internship for students and freshers.",
+      "source": "MyInternships.in",
+      "url": "https://myinternships.in/internships/consulting"
+    },
+    {
+      "id": "con-huron-ai",
+      "company": "Huron Consulting",
+      "title": "AI Consulting Internship",
+      "category": "Consulting",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Gandhinagar",
+      "workMode": "On-site",
+      "stipend": "₹15,000/mo",
+      "posted": "2026-12-19",
+      "stack": [
+        "AI Strategy",
+        "Python",
+        "Advisory"
+      ],
+      "notes": "3-month AI Consulting internship in Gandhinagar, Gujarat.",
+      "source": "MyInternships.in",
+      "url": "https://myinternships.in/internships/consulting"
+    },
+    {
+      "id": "ai-philips-aieng",
+      "company": "Philips",
+      "title": "AI Engineer Intern",
+      "category": "Data & AI",
+      "subrole": "AI Engineer",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru (KA)",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-01",
+      "stack": [
+        "Python",
+        "LLMs",
+        "AI Engineering",
+        "PyTorch"
+      ],
+      "notes": "Off-cycle AI Engineer internship in Karnataka.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "ai-aryaxai-agent",
+      "company": "AryaXAI",
+      "title": "AI Agent Engineer Intern",
+      "category": "Data & AI",
+      "subrole": "AI Engineer",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Remote",
+      "workMode": "Remote",
+      "stipend": "—",
+      "posted": "2026-06-25",
+      "stack": [
+        "AI Agents",
+        "Python",
+        "LLMs",
+        "RAG"
+      ],
+      "notes": "Remote AI Agent Engineer internship for 2027 batch.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "ai-oneimpression-gen",
+      "company": "One Impression",
+      "title": "AI Generalist Intern",
+      "category": "Data & AI",
+      "subrole": "AI Engineer",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Remote",
+      "workMode": "Remote",
+      "stipend": "—",
+      "posted": "2026-11-12",
+      "stack": [
+        "GenAI",
+        "Automation",
+        "Python",
+        "LLMs"
+      ],
+      "notes": "Remote AI Generalist internship for 2027 batch.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "da-labcorp-analyst",
+      "company": "Labcorp",
+      "title": "Intern - Associate Data Analyst",
+      "category": "Data & AI",
+      "subrole": "Data Analyst",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru (KA)",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-04",
+      "stack": [
+        "SQL",
+        "Excel",
+        "Data Analysis",
+        "Python"
+      ],
+      "notes": "Off-cycle Associate Data Analyst internship in Karnataka.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-enverus-ba",
+      "company": "Enverus",
+      "title": "Intern - Business Analyst",
+      "category": "Data & AI",
+      "subrole": "Data Analyst",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru (KA)",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-18",
+      "stack": [
+        "SQL",
+        "BI",
+        "Excel",
+        "Analytics"
+      ],
+      "notes": "Off-cycle Business & Data Analyst internship in Karnataka.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/data-and-analytics/india"
+    },
+    {
+      "id": "da-danfoss-bi",
+      "company": "Danfoss",
+      "title": "Software Intern (Data & Power BI)",
+      "category": "Data & AI",
+      "subrole": "Data Analyst",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Pune",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-10-26",
+      "stack": [
+        "Power BI",
+        "SQL",
+        "Data Analytics",
+        "Python"
+      ],
+      "notes": "Data & Power BI analytics internship in Pune.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "mlr-hpe-ailab",
+      "company": "Hewlett Packard Enterprise",
+      "title": "PhD / Research Intern - AI Research Lab",
+      "category": "Data & AI",
+      "subrole": "ML / Research",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-12",
+      "stack": [
+        "Deep Learning",
+        "PyTorch",
+        "Research",
+        "AI"
+      ],
+      "notes": "Off-cycle AI Research Lab internship in Bengaluru.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "mlr-apple-ads",
+      "company": "Apple",
+      "title": "PhD Intern, Apple Ads (Machine Learning)",
+      "category": "Data & AI",
+      "subrole": "ML / Research",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Hyderabad",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-09-20",
+      "stack": [
+        "Machine Learning",
+        "Python",
+        "Ads ML",
+        "Research"
+      ],
+      "notes": "Off-cycle Machine Learning research internship in Hyderabad.",
+      "source": "inroad",
+      "url": "https://www.the-inroad.com/off-cycle-internships/india"
+    },
+    {
+      "id": "mlr-marvell-ai",
+      "company": "Marvell",
+      "title": "Research Intern (PhD), Storage Systems for AI",
+      "category": "Data & AI",
+      "subrole": "ML / Research",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Hyderabad",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-10-04",
+      "stack": [
+        "AI Systems",
+        "C++",
+        "Research",
+        "Storage"
+      ],
+      "notes": "AI systems research internship in Hyderabad.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "de-atkins-dataeng",
+      "company": "AtkinsRéalis",
+      "title": "Data Engineering Intern",
+      "category": "Data & AI",
+      "subrole": "Data Engineering",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-03",
+      "stack": [
+        "Python",
+        "SQL",
+        "ETL",
+        "Data Pipelines"
+      ],
+      "notes": "Off-campus Data Engineering internship in Bengaluru.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "de-fogwing-de",
+      "company": "Fogwing",
+      "title": "Data Engineer Intern",
+      "category": "Data & AI",
+      "subrole": "Data Engineering",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": true,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-12-22",
+      "stack": [
+        "Python",
+        "SQL",
+        "Data Pipelines",
+        "Cloud"
+      ],
+      "notes": "Fresh December 2026 Data Engineer opening in Bengaluru.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sec-finacplus-devops",
+      "company": "FinacPlus",
+      "title": "DevOps Engineer – Intern",
+      "category": "Software",
+      "subrole": "DevOps & Security",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-11",
+      "stack": [
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Linux"
+      ],
+      "notes": "Off-campus DevOps engineering internship in Bengaluru.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sec-nestack-cyber",
+      "company": "Nestack Technologies",
+      "title": "Cybersecurity Intern",
+      "category": "Software",
+      "subrole": "DevOps & Security",
+      "cycle": "Winter / Off-Cycle 2026–27",
+      "stated": false,
+      "location": "Hyderabad",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-11-24",
+      "stack": [
+        "Security",
+        "Networking",
+        "VAPT",
+        "Linux"
+      ],
+      "notes": "Off-campus Cybersecurity internship in Hyderabad.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    },
+    {
+      "id": "sec-rubrik-appsec",
+      "company": "Rubrik",
+      "title": "Application Security Intern",
+      "category": "Software",
+      "subrole": "DevOps & Security",
+      "cycle": "Summer 2027",
+      "stated": false,
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "stipend": "—",
+      "posted": "2026-06-26",
+      "stack": [
+        "AppSec",
+        "Security",
+        "Python",
+        "Cloud"
+      ],
+      "notes": "Application Security off-campus internship in Bengaluru.",
+      "source": "CareersAt.Tech",
+      "url": "https://careersat.tech/jobs/batch/2027"
+    }
+  ],
+  "radar": [
+    {
+      "company": "Rubrik",
+      "track": "Software",
+      "lastDrop": "2026-11-27",
+      "window": "Sep – Dec (Winter / Summer)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Amazon (ADCI)",
+      "track": "Software",
+      "lastDrop": "2026-10-23",
+      "window": "Oct – Jan (6M & Summer)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Incubyte",
+      "track": "Software",
+      "lastDrop": "2026-12-18",
+      "window": "Dec – Jan (6M Craftsperson)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Google India",
+      "track": "Software",
+      "lastDrop": "2026-11-20",
+      "window": "Sep – Jan (STEP / SWE)",
+      "confidence": "typical window",
+      "status": "Waiting"
+    },
+    {
+      "company": "Stripe",
+      "track": "Software",
+      "lastDrop": "2026-10-28",
+      "window": "Oct – Dec (New Grad & Intern)",
+      "confidence": "typical window",
+      "status": "Dropped"
+    },
+    {
+      "company": "Salesforce",
+      "track": "Software",
+      "lastDrop": "2026-10-15",
+      "window": "Jan Wave · Futureforce",
+      "confidence": "typical window",
+      "status": "Waiting"
+    },
+    {
+      "company": "Uber India",
+      "track": "Software",
+      "lastDrop": "2026-10-10",
+      "window": "Aug – Jan (UberStar / SWE)",
+      "confidence": "typical window",
+      "status": "Waiting"
+    },
+    {
+      "company": "TCS",
+      "track": "Software",
+      "lastDrop": "2026-10-20",
+      "window": "Rolling (NQT / HackQuest)",
+      "confidence": "rolling",
+      "status": "Open Now"
+    },
+    {
+      "company": "Microsoft",
+      "track": "Data & AI",
+      "lastDrop": "2026-12-14",
+      "window": "Aug – Jan (Applied Sciences)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "PayPal",
+      "track": "Data & AI",
+      "lastDrop": "2026-12-15",
+      "window": "Nov – Jan (Off-Cycle DS)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Oliver Wyman",
+      "track": "Data & AI",
+      "lastDrop": "2026-12-17",
+      "window": "Nov – Jan (Off-Cycle DS)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Marsh McLennan",
+      "track": "Data & AI",
+      "lastDrop": "2026-12-17",
+      "window": "Nov – Jan (Risk & DS)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Genpact",
+      "track": "Data & AI",
+      "lastDrop": "2026-12-23",
+      "window": "Rolling (NCR Tech/Analytics)",
+      "confidence": "rolling",
+      "status": "Open Now"
+    },
+    {
+      "company": "Wayfair",
+      "track": "Data & AI",
+      "lastDrop": "2026-11-25",
+      "window": "Oct – Jan (ML & SWE)",
+      "confidence": "typical window",
+      "status": "Open Now"
+    },
+    {
+      "company": "VoloPay",
+      "track": "Product",
+      "lastDrop": "2026-12-23",
+      "window": "Rolling (Founder’s Office)",
+      "confidence": "rolling",
+      "status": "Open Now"
+    },
+    {
+      "company": "ixigo",
+      "track": "Product",
+      "lastDrop": "2026-12-11",
+      "window": "Nov – Jan (Product Intern)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Livspace",
+      "track": "Product",
+      "lastDrop": "2026-12-01",
+      "window": "Nov – Feb (Product & Growth)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Upstox",
+      "track": "Product",
+      "lastDrop": "2026-11-28",
+      "window": "Nov – Jan (CX & Product)",
+      "confidence": "typical window",
+      "status": "Open Now"
+    },
+    {
+      "company": "Rapido",
+      "track": "Product",
+      "lastDrop": "2026-10-22",
+      "window": "Oct – Jan (APM / PM Intern)",
+      "confidence": "typical window",
+      "status": "Dropped"
+    },
+    {
+      "company": "Meesho",
+      "track": "Product",
+      "lastDrop": "2026-11-15",
+      "window": "Jan – Mar (Product & Analytics)",
+      "confidence": "typical window",
+      "status": "Waiting"
+    },
+    {
+      "company": "Deloitte USI",
+      "track": "Consulting",
+      "lastDrop": "2026-11-08",
+      "window": "Twice Yearly (Nov & Feb)",
+      "confidence": "typical window",
+      "status": "Open Now"
+    },
+    {
+      "company": "EY (SaT)",
+      "track": "Consulting",
+      "lastDrop": "2026-12-12",
+      "window": "Nov – Feb (Industrial Trainee)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Boston Consulting Group",
+      "track": "Consulting",
+      "lastDrop": "2026-12-19",
+      "window": "Dec – Feb (Analytics & Case)",
+      "confidence": "verified",
+      "status": "Open Now"
+    },
+    {
+      "company": "Kroll",
+      "track": "Consulting",
+      "lastDrop": "2026-12-10",
+      "window": "Oct – Jan (Advisory/Valuation)",
+      "confidence": "verified",
+      "status": "Open Now"
+    }
+  ]
+}
